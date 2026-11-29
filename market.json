@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -97,6 +97,13 @@
  ],
  "news": [
   {
+   "en": "Ex-housing company chief Hisham Abu El-Atta told Youm7 project costs rise 15–20% a year, finance takes at least 5% of sales and top developer margins are about 10%.",
+   "ar": "قال هشام أبو العطا، الرئيس الأسبق للشركة القابضة للتشييد، لليوم السابع إن تكاليف المشروعات ترتفع 15% إلى 20% سنويًا، وإن التمويل يستهلك 5% على الأقل من المبيعات، وهامش ربح أفضل المطورين نحو 10%.",
+   "src": "Youm7",
+   "url": "https://www.youm7.com/story/2026/11/28/%D9%87%D8%B4%D8%A7%D9%85-%D8%A3%D8%A8%D9%88-%D8%A7%D9%84%D8%B9%D8%B7%D8%A7-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B7%D9%84%D8%A8-%D9%8A%D8%A4%D9%83%D8%AF%D8%A7%D9%86-%D8%AA%D9%88%D8%A7%D8%B2%D9%86/7635739",
+   "d": "2026-11-28"
+  },
+  {
    "en": "The Central Bank quoted the dollar at EGP 54.62 buy and 54.76 sell on 26 November, with the local rate broadly flat while the global dollar index eased.",
    "ar": "سجّل الدولار في البنك المركزي 54.62 جنيهًا للشراء و54.76 للبيع يوم 26 نوفمبر، مع استقرار شبه تام للسعر المحلي رغم تراجع مؤشر الدولار عالميًا.",
    "src": "Nl7za",
@@ -111,25 +118,18 @@
    "d": "2026-11-25"
   },
   {
+   "en": "JLL's Q3 report shows Cairo sale prices up 3.6% a year while rents rose 15.5% in New Cairo; about 19,600 more units are due in Q4.",
+   "ar": "أظهر تقرير جيه إل إل للربع الثالث ارتفاع أسعار البيع في القاهرة 3.6% سنويًا مقابل زيادة الإيجارات 15.5% في القاهرة الجديدة، مع توقع دخول نحو 19,600 وحدة في الربع الرابع.",
+   "src": "Masrawy",
+   "url": "https://www.masrawy.com/news/realestate-news/details/2026/11/24/3083679/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%82%D9%82-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-15-5-%D9%886-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-15-%D8%AE%D9%84%D8%A7%D9%84-2026",
+   "d": "2026-11-24"
+  },
+  {
    "en": "A Mortgage Finance Federation official said lender mortgages based on the 21% policy rate can cost 25% or more, against 8–12% under the social housing fund.",
    "ar": "قال مسؤول بالاتحاد المصري للتمويل العقاري إن التمويل العقاري المرتبط بسعر فائدة المركزي البالغ 21% قد تتجاوز كلفته 25%، مقابل 8% إلى 12% في صندوق الإسكان الاجتماعي.",
    "src": "Al Aqaria",
    "url": "https://www.aleqaria.com.eg/post/details/359315/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-02623",
    "d": "2026-11-24"
-  },
-  {
-   "en": "Bloom Gate's property bulletin puts inflation at 13.9% and bank rates at 20% for deposits and 21% for lending after October's 1-point hike.",
-   "ar": "ذكرت نشرة بلوم العقارية أن التضخم بلغ 13.9% وأن الفائدة وصلت إلى 20% للإيداع و21% للإقراض بعد رفعها نقطة مئوية في أكتوبر.",
-   "src": "Bloom Gate",
-   "url": "https://bloom-gate.com/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9/%D9%86%D8%B4%D8%B1%D8%A9-%D8%A8%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D8%AF-232/",
-   "d": "2026-11-24"
-  },
-  {
-   "en": "A New Cairo developer told Masrawy that higher interest rates may slow demand for a while as savers move money into bank deposits.",
-   "ar": "قال مطور عقاري بالقاهرة الجديدة لموقع مصراوي إن ارتفاع الفائدة قد يبطئ الطلب مؤقتًا مع اتجاه المدخرين إلى الودائع المصرفية.",
-   "src": "Masrawy",
-   "url": "https://www.masrawy.com/news/realestate-news/details/2026/11/23/3083004/%D9%85%D8%B7%D9%88%D8%B1-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B6%D8%A7%D8%B9%D9%81%D8%AA-%D8%B9%D8%AF%D8%A9-%D9%85%D8%B1%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-4-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%88%D8%B3%D8%B7-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9",
-   "d": "2026-11-23"
   },
   {
    "en": "The Central Bank's last rate meeting of 2026 is on 17 December. A former bank chairman puts the chance of another 1% hike at 70%, after a 1% rise at the previous meeting.",
@@ -140,8 +140,8 @@
   }
  ],
  "outlook": {
-  "en": "Factory rebar prices held at EGP 38,500–40,850 per ton on 28 November and average grey cement eased slightly, but JLL reports building costs up 19% in a year and finishing up 23%. With inflation near 14% and lending rates at 21%, mortgages stay costly. Main risks for a small developer are another rate rise on 17 December, buyers favouring bank deposits, and margin pressure from rising finishing costs.",
-  "ar": "استقرت أسعار حديد التسليح تسليم المصنع بين 38,500 و40,850 جنيهًا للطن في 28 نوفمبر، وتراجع متوسط سعر الأسمنت الرمادي قليلًا، غير أن جيه إل إل تشير إلى ارتفاع تكاليف البناء 19% خلال عام والتشطيبات 23%. ومع تضخم يقارب 14% وفائدة إقراض 21% يظل التمويل العقاري مكلفًا. وأبرز المخاطر على المطور الصغير احتمال رفع جديد للفائدة في 17 ديسمبر، وتفضيل المشترين للودائع البنكية، وضغط ارتفاع تكاليف التشطيب على الهوامش."
+  "en": "Factory rebar held at EGP 38,500–40,850 a ton on 29 November and average grey cement fell to about 3,918. JLL reports sale prices up only 3.6% a year against building costs up 19%, and a former sector chief puts top developer margins near 10%. Main risks for a small developer are costs outpacing prices, 21% lending rates keeping mortgages costly, and a possible further rate rise.",
+  "ar": "استقر حديد التسليح تسليم المصنع بين 38,500 و40,850 جنيهًا للطن في 29 نوفمبر، وتراجع متوسط الأسمنت الرمادي إلى نحو 3,918 جنيهًا. وتشير جيه إل إل إلى ارتفاع أسعار البيع 3.6% فقط سنويًا مقابل 19% لتكاليف البناء، ويقدّر مسؤول سابق بالقطاع هامش أفضل المطورين بنحو 10%. وأبرز المخاطر على المطور الصغير تجاوز التكاليف للأسعار، وبقاء التمويل العقاري مكلفًا مع فائدة إقراض 21%، واحتمال رفع جديد للفائدة."
  },
  "h": [
   {
@@ -241,6 +241,11 @@
   },
   {
    "d": "2026-11-28",
+   "lo": 25000,
+   "hi": 40000
+  },
+  {
+   "d": "2026-11-29",
    "lo": 25000,
    "hi": 40000
   }
