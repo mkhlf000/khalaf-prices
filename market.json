@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -97,6 +97,20 @@
  ],
  "news": [
   {
+   "en": "The central bank holds its last 2026 rate meeting on 17 December; the overnight deposit rate is 20% and the lending rate 21%.",
+   "ar": "يعقد البنك المركزي آخر اجتماعاته لعام 2026 بشأن أسعار الفائدة في 17 ديسمبر، فيما يبلغ عائد الإيداع لليلة واحدة 20% وعائد الإقراض 21%.",
+   "src": "Cairo Mubasher",
+   "url": "https://www.cairomubasher.com/259830",
+   "d": "2026-12-02"
+  },
+  {
+   "en": "The pound gained about 2.5% against the dollar in November, with the central bank rate moving from 55.78 to 54.41 EGP per dollar.",
+   "ar": "ارتفع الجنيه بنحو 2.5% أمام الدولار خلال نوفمبر، إذ تراجع سعر البنك المركزي من 55.78 إلى 54.41 جنيه للدولار.",
+   "src": "Youlyou",
+   "url": "https://www.youlyou.com/107857",
+   "d": "2026-12-02"
+  },
+  {
    "en": "Naguib Sawiris said the market is not in a bubble; developers face sudden building-cost rises, slow permits and high interest rates, and resale of instalment units is the real difficulty.",
    "ar": "قال نجيب ساويرس إن السوق العقارية لا تمر بفقاعة، وإن المطورين يواجهون قفزات مفاجئة في تكاليف البناء وبطء التراخيص وارتفاع الفائدة، وإن صعوبة إعادة بيع الوحدات المقسطة هي التحدي الحقيقي.",
    "src": "Alam Al-Mal",
@@ -104,44 +118,30 @@
    "d": "2026-12-02"
   },
   {
+   "en": "Units sold in the first nine months of 2026 rose about 4% to 52,000 while sales value rose about 2%; Madinet Masr's CEO expects prices to rise 15–20% in 2027.",
+   "ar": "ارتفع عدد الوحدات المبيعة في أول تسعة أشهر من 2026 بنحو 4% إلى 52 ألف وحدة، وزادت قيمة المبيعات نحو 2%، ويتوقع رئيس مدينة مصر زيادة الأسعار 15–20% في 2027.",
+   "src": "Bloom Gate",
+   "url": "https://bloom-gate.com/%D8%A3%D8%B3%D9%88%D8%A7%D9%82/%D8%AA%D8%A8%D8%A7%D8%B7%D8%A4-%D8%AD%D8%B1%D9%83%D8%A9-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1/",
+   "d": "2026-12-01"
+  },
+  {
+   "en": "Madinet Masr's CEO said private developers deliver under 200,000 homes a year against needs of about one million, so demand still exceeds supply.",
+   "ar": "قال الرئيس التنفيذي لمدينة مصر إن المطورين من القطاع الخاص يسلّمون أقل من 200 ألف وحدة سنويًا مقابل احتياج يقارب مليون وحدة، ما يعني أن الطلب لا يزال يفوق العرض.",
+   "src": "Amwal Al Ghad",
+   "url": "https://amwalalghad.com/2026/12/01/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D9%81%D8%AC/",
+   "d": "2026-12-01"
+  },
+  {
    "en": "Coldwell Banker's Hisham El-Far says some investors struggle to resell units because developers now offer up to 10-year plans; some sellers may accept below their purchase price.",
    "ar": "قال هشام الفار من كولدويل بانكر إن بعض المستثمرين يواجهون صعوبة في إعادة بيع وحداتهم لأن المطورين يقدمون أنظمة سداد حتى 10 سنوات، وقد يقبل بعض البائعين بأسعار أقل من سعر الشراء.",
    "src": "Al Mal News",
    "url": "https://almalnews.com/2151011/%D8%B5%D8%B9%D9%88%D8%A8%D8%A9-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%AA%D8%B3%D8%A7%D8%A4%D9%84%D8%A7%D8%AA/",
    "d": "2026-12-01"
-  },
-  {
-   "en": "A developer told Masrawy property prices have risen about 10% since the start of 2026, with the gap between prices and buyers' purchasing power the main challenge.",
-   "ar": "قال مطور عقاري لمصراوي إن أسعار العقارات ارتفعت نحو 10% منذ بداية 2026، وإن الفجوة بين الأسعار والقدرة الشرائية للمشترين هي التحدي الأبرز.",
-   "src": "Masrawy",
-   "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/1/3087327/%D9%85%D8%B7%D9%88%D8%B1-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B1%D8%AA%D9%81%D8%B9%D8%AA-10-%D9%85%D9%86%D8%B0-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-2026-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-2027",
-   "d": "2026-12-01"
-  },
-  {
-   "en": "Tamweel Mortgage Finance expects market mortgage lending to reach EGP 47–50bn by end-2026 and asks for a preferential 15–16% rate, saying rising interest rates are hurting individual borrowers.",
-   "ar": "تتوقع شركة «تمويل للتمويل العقاري» أن يبلغ حجم التمويل العقاري في السوق 47 إلى 50 مليار جنيه بنهاية 2026، وتطالب بسعر فائدة تفضيلي بين 15% و16%، مشيرةً إلى أن ارتفاع الفائدة يضغط على الأفراد.",
-   "src": "Al Borsa",
-   "url": "https://alborsaanews.com/2026/12/01/2010281",
-   "d": "2026-12-01"
-  },
-  {
-   "en": "The FRA said mortgage finance rose 40.7% to EGP 35.3bn in the first eight months of 2026; from January, lenders may finance up to 50% of their capital base.",
-   "ar": "أعلنت الهيئة العامة للرقابة المالية ارتفاع التمويل العقاري 40.7% إلى 35.3 مليار جنيه في أول ثمانية أشهر من 2026، وابتداءً من يناير يُسمح للشركات بالتمويل حتى 50% من قاعدتها الرأسمالية.",
-   "src": "Youm7",
-   "url": "https://www.youm7.com/story/2026/11/30/35-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D8%AA%D9%85%D9%88%D9%8A%D9%84%D8%A7%D8%AA-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D9%81%D9%89-8-%D8%A3%D8%B4%D9%87%D8%B1-%D9%88%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%AA%D8%B7%D9%84%D9%82/7637949",
-   "d": "2026-11-30"
-  },
-  {
-   "en": "Aqarmap's November 2026 update puts the average 7th Zone apartment price at EGP 27,608 per m², up 9.1% over the past 12 months.",
-   "ar": "تشير بيانات عقار ماب المحدّثة في نوفمبر 2026 إلى أن متوسط سعر متر الشقق في الحي السابع بلغ 27,608 جنيهًا، بزيادة 9.1% خلال 12 شهرًا.",
-   "src": "Aqarmap",
-   "url": "https://aqarmap.com.eg/ar/neighborhood/cairo/nasr-city/el-hay-el-sabea/",
-   "d": "2026-11-30"
   }
  ],
  "outlook": {
-  "en": "Factory rebar prices were unchanged on 2 December, while industry figures say prices rose about 10% this year and resale of instalment units is getting harder. The main risks for a small developer are building costs, slow permits, and high interest rates (deposit rate 20%, next central bank meeting 17 December), plus competition from 10-year developer payment plans.",
-  "ar": "استقرت أسعار حديد التسليح تسليم المصنع في 2 ديسمبر، فيما يشير مسؤولون في القطاع إلى ارتفاع الأسعار نحو 10% هذا العام وصعوبة متزايدة في إعادة بيع الوحدات المقسطة. وأبرز المخاطر على المطور الصغير تكاليف البناء وبطء التراخيص وارتفاع الفائدة (20% على الإيداع، والاجتماع المقبل للبنك المركزي في 17 ديسمبر)، إضافةً إلى منافسة أنظمة السداد الممتدة حتى 10 سنوات."
+  "en": "Sales volumes are still growing slowly while average unit values dipped in 2026, and large developers expect price rises of 10–20% in 2027 on higher building and finance costs. Ezz rebar rose to EGP 41,450 a ton on 3 December. Main risks for a small developer: building costs, 20–21% policy rates ahead of the 17 December decision, and competition from long developer payment plans that make resale harder.",
+  "ar": "لا تزال أحجام المبيعات تنمو ببطء مع تراجع متوسط قيمة الوحدة في 2026، ويتوقع كبار المطورين زيادة الأسعار بين 10 و20% في 2027 بسبب ارتفاع تكاليف البناء والتمويل. وارتفع حديد عز إلى 41,450 جنيهًا للطن في 3 ديسمبر. وأبرز المخاطر على المطور الصغير: تكاليف البناء، وأسعار فائدة عند 20–21% قبل قرار 17 ديسمبر، ومنافسة أنظمة السداد الطويلة التي تصعّب إعادة البيع."
  },
  "h": [
   {
@@ -261,6 +261,11 @@
   },
   {
    "d": "2026-12-02",
+   "lo": 25000,
+   "hi": 40000
+  },
+  {
+   "d": "2026-12-03",
    "lo": 25000,
    "hi": 40000
   }
