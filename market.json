@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -47,60 +47,67 @@
  },
  "comps": [
   {
-   "en": "7th Zone, Al Khalifa Al Zaher St., 250 m²",
-   "ar": "الحي السابع، شارع الخليفة الظاهر، 250 م²",
-   "m2": 250,
-   "p": 7500000
-  },
-  {
-   "en": "7th Zone, El Mahdy Ben Baraka St., 140 m²",
-   "ar": "الحي السابع، شارع المهدي بن بركة، 140 م²",
-   "m2": 140,
-   "p": 5500000
-  },
-  {
-   "en": "7th Zone, Abu El Qasem El Mahdy St., 160 m²",
-   "ar": "الحي السابع، شارع أبو القاسم المهدي، 160 م²",
+   "en": "7th Zone, Dhaker Hussein – Al Mithaq St., 160 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين – الميثاق، 160 م²",
    "m2": 160,
-   "p": 4750000
+   "p": 4500000
   },
   {
-   "en": "7th Zone, Dr. Abdallah El Araby St., 160 m²",
-   "ar": "الحي السابع، شارع الدكتور عبد الله العربي، 160 م²",
+   "en": "7th Zone, Abbas El Akkad St., 186 m²",
+   "ar": "الحي السابع، شارع عباس العقاد، 186 م²",
+   "m2": 186,
+   "p": 7000000
+  },
+  {
+   "en": "7th Zone, International Garden (Al Ghawas St.), 150 m²",
+   "ar": "الحي السابع، الحديقة الدولية (شارع الغواص)، 150 م²",
+   "m2": 150,
+   "p": 3750000
+  },
+  {
+   "en": "7th Zone, International Garden, 145 m²",
+   "ar": "الحي السابع، الحديقة الدولية، 145 م²",
+   "m2": 145,
+   "p": 3800000
+  },
+  {
+   "en": "7th Zone, Nasr City, 220 m²",
+   "ar": "الحي السابع، مدينة نصر، 220 م²",
+   "m2": 220,
+   "p": 7200000
+  },
+  {
+   "en": "7th Zone, Nasr City, 160 m²",
+   "ar": "الحي السابع، مدينة نصر، 160 م²",
    "m2": 160,
-   "p": 4000000
+   "p": 5300000
   },
   {
-   "en": "7th Zone, Dr. Mahmoud Ibrahim St., 135 m²",
-   "ar": "الحي السابع، شارع الدكتور محمود إبراهيم، 135 م²",
-   "m2": 135,
-   "p": 5000000
+   "en": "7th Zone, Dhaker Hussein St., 230 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين، 230 م²",
+   "m2": 230,
+   "p": 5200000
   },
   {
-   "en": "7th Zone, Dr. Abdallah El Araby St., 180 m²",
-   "ar": "الحي السابع، شارع الدكتور عبد الله العربي، 180 م²",
-   "m2": 180,
-   "p": 5500000
-  },
-  {
-   "en": "7th Zone, Dr. Mahmoud Ibrahim St., 175 m²",
-   "ar": "الحي السابع، شارع الدكتور محمود إبراهيم، 175 م²",
-   "m2": 175,
-   "p": 5600000
-  },
-  {
-   "en": "7th Zone, Ibrahim Ben El Mahdy St., 185 m²",
-   "ar": "الحي السابع، شارع إبراهيم بن المهدي، 185 م²",
-   "m2": 185,
+   "en": "7th Zone, International Garden, 190 m²",
+   "ar": "الحي السابع، الحديقة الدولية، 190 م²",
+   "m2": 190,
    "p": 5500000
   }
  ],
  "news": [
   {
-   "en": "The Social Housing Fund plans to offer 19,000 units built with private developers on 17 plots in 8 new cities before the end of 2026.",
-   "ar": "يعتزم صندوق الإسكان الاجتماعي طرح 19 ألف وحدة سكنية تُنفَّذ بالشراكة مع القطاع الخاص على 17 قطعة أرض في 8 مدن جديدة قبل نهاية 2026.",
-   "src": "Youm7",
-   "url": "https://www.youm7.com/story/2026/12/4/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%B7%D8%B1%D8%AD-19-%D8%A3%D9%84%D9%81-%D9%88%D8%AD%D8%AF%D8%A9-%D8%B3%D9%83%D9%86%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9/7642817",
+   "en": "Large developers are offering discounts of up to 64% and payment plans of up to 16 years as sales slow; analysts say smaller developers face the most pressure.",
+   "ar": "تطرح شركات تطوير كبرى خصومات تصل إلى 64% وخطط سداد تمتد حتى 16 عامًا مع تباطؤ المبيعات، ويرى محللون أن المطورين الأصغر هم الأكثر تعرضًا للضغوط.",
+   "src": "Egy In",
+   "url": "https://www.egyin.com/article/164817/%C2%AB%D8%B7%D9%88%D9%82-%D9%86%D8%AC%D8%A7%D8%A9-%D9%84%D9%84%D8%B3%D9%88%D9%82-%D8%A3%D9%85-%D9%81%D8%AE-%D9%85%D8%A7%D9%84%D9%8A%C2%BB-%D8%B7%D8%B1%D8%AD",
+   "d": "2026-12-05"
+  },
+  {
+   "en": "Parliament's housing committee discussed an evaluation of the building-violations reconciliation law (Law 187 of 2023).",
+   "ar": "ناقشت لجنة الإسكان بمجلس النواب تقييم قانون التصالح في مخالفات البناء رقم 187 لسنة 2023.",
+   "src": "Ahl Masr News",
+   "url": "https://ahlmasrnews.com/news/economy/13509208/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%A3%D9%86%D8%B4%D8%B7%D8%A9",
    "d": "2026-12-04"
   },
   {
@@ -125,23 +132,16 @@
    "d": "2026-12-02"
   },
   {
-   "en": "Naguib Sawiris said the market is not in a bubble; developers face sudden building-cost rises, slow permits and high interest rates, and resale of instalment units is the real difficulty.",
-   "ar": "قال نجيب ساويرس إن السوق العقارية لا تمر بفقاعة، وإن المطورين يواجهون قفزات مفاجئة في تكاليف البناء وبطء التراخيص وارتفاع الفائدة، وإن صعوبة إعادة بيع الوحدات المقسطة هي التحدي الحقيقي.",
-   "src": "Alam Al-Mal",
-   "url": "https://alamalmal.net/article/944764/%D8%B3%D8%A7%D9%88%D9%8A%D8%B1%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D8%A7-%D8%AA%D9%85%D8%B1-%D8%A8%D9%81%D9%82%D8%A7%D8%B9%D8%A9-%D9%883",
-   "d": "2026-12-02"
-  },
-  {
-   "en": "The local development minister said amendments to the building-violations reconciliation law will go to parliament in December to fix problems found in practice.",
-   "ar": "قالت وزيرة التنمية المحلية إن تعديلات قانون التصالح في مخالفات البناء ستُحال إلى مجلس النواب خلال ديسمبر لمعالجة المشكلات التي ظهرت عند التطبيق.",
-   "src": "Osoul Misr",
-   "url": "https://www.osoulmisrmagazine.com/453835",
+   "en": "A developer told Masrawy that property prices have risen about 10% since the start of 2026, and that the gap between prices and buyers' means is the main challenge.",
+   "ar": "قال مطور عقاري لموقع مصراوي إن أسعار العقارات ارتفعت نحو 10% منذ بداية 2026، وإن الفجوة بين الأسعار والقدرة الشرائية هي التحدي الأبرز.",
+   "src": "Masrawy",
+   "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/1/3087327/%D9%85%D8%B7%D9%88%D8%B1-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B1%D8%AA%D9%81%D8%B9%D8%AA-10-%D9%85%D9%86%D8%B0-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-2026-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-2027",
    "d": "2026-12-01"
   }
  ],
  "outlook": {
-  "en": "Property Finder now puts Nasr City zone averages at about EGP 26,000–35,500 per m², and mortgage lending keeps growing. Rates stay high at 20–21%, with analysts expecting a hold on 17 December. Main risks for a small developer are building-material and finance costs, which set the floor for prices, and pending changes to permit and reconciliation rules.",
-  "ar": "يقدّر موقع بروبرتي فايندر متوسط سعر المتر في أحياء مدينة نصر بنحو 26 إلى 35.5 ألف جنيه، فيما يواصل التمويل العقاري نموه. وتظل الفائدة مرتفعة عند 20–21% مع توقع المحللين تثبيتها في 17 ديسمبر. وأبرز المخاطر على المطور الصغير تكلفة مواد البناء والتمويل التي تحدد الحد الأدنى للأسعار، والتعديلات المرتقبة على قواعد التراخيص والتصالح."
+  "en": "Nasr City zone averages stay around EGP 26,000–35,500 per m², and older-zone listings show little change. Sales are slowing and big developers are competing with deep discounts and long payment plans. For a small developer, the main risks are weaker demand, building and finance costs with rates at 20–21%, and pending changes to reconciliation rules.",
+  "ar": "تبقى متوسطات سعر المتر في أحياء مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه، دون تغير يُذكر في عروض الأحياء القديمة. وتتباطأ المبيعات، فيما يتنافس كبار المطورين بخصومات كبيرة وخطط سداد طويلة. وأبرز المخاطر على المطور الصغير ضعف الطلب، وتكلفة البناء والتمويل مع فائدة عند 20–21%، والتعديلات المرتقبة على قواعد التصالح."
  },
  "h": [
   {
@@ -276,6 +276,11 @@
   },
   {
    "d": "2026-12-05",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-06",
    "lo": 26000,
    "hi": 35500
   }
