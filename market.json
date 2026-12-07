@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -47,55 +47,69 @@
  },
  "comps": [
   {
-   "en": "7th Zone, Dhaker Hussein – Al Mithaq St., 160 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين – الميثاق، 160 م²",
+   "en": "7th Zone, Al Khalifa Al Zaher St., 250 m²",
+   "ar": "الحي السابع، شارع الخليفة الظاهر، 250 م²",
+   "m2": 250,
+   "p": 7500000
+  },
+  {
+   "en": "7th Zone, Al Mahdi Ben Baraka St., 200 m²",
+   "ar": "الحي السابع، شارع المهدي بن بركة، 200 م²",
+   "m2": 200,
+   "p": 5800000
+  },
+  {
+   "en": "7th Zone, Abu Al Qasim Al Mahdi St., 160 m²",
+   "ar": "الحي السابع، شارع أبو القاسم المهدي، 160 م²",
    "m2": 160,
-   "p": 4500000
+   "p": 4750000
   },
   {
-   "en": "7th Zone, Abbas El Akkad St., 186 m²",
-   "ar": "الحي السابع، شارع عباس العقاد، 186 م²",
-   "m2": 186,
-   "p": 7000000
-  },
-  {
-   "en": "7th Zone, International Garden (Al Ghawas St.), 150 m²",
-   "ar": "الحي السابع، الحديقة الدولية (شارع الغواص)، 150 م²",
-   "m2": 150,
-   "p": 3750000
-  },
-  {
-   "en": "7th Zone, International Garden, 145 m²",
-   "ar": "الحي السابع، الحديقة الدولية، 145 م²",
-   "m2": 145,
-   "p": 3800000
-  },
-  {
-   "en": "7th Zone, Nasr City, 220 m²",
-   "ar": "الحي السابع، مدينة نصر، 220 م²",
-   "m2": 220,
-   "p": 7200000
-  },
-  {
-   "en": "7th Zone, Nasr City, 160 m²",
-   "ar": "الحي السابع، مدينة نصر، 160 م²",
-   "m2": 160,
-   "p": 5300000
-  },
-  {
-   "en": "7th Zone, Dhaker Hussein St., 230 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين، 230 م²",
-   "m2": 230,
-   "p": 5200000
-  },
-  {
-   "en": "7th Zone, International Garden, 190 m²",
-   "ar": "الحي السابع، الحديقة الدولية، 190 م²",
-   "m2": 190,
+   "en": "7th Zone, Dr. Abdallah Al Araby St., 180 m²",
+   "ar": "الحي السابع، شارع الدكتور عبد الله العربي، 180 م²",
+   "m2": 180,
    "p": 5500000
+  },
+  {
+   "en": "7th Zone, Dr. Mahmoud Ibrahim St., 175 m²",
+   "ar": "الحي السابع، شارع الدكتور محمود إبراهيم، 175 م²",
+   "m2": 175,
+   "p": 5600000
+  },
+  {
+   "en": "7th Zone, Ahmed Fahim St., 220 m²",
+   "ar": "الحي السابع، شارع أحمد فهيم، 220 م²",
+   "m2": 220,
+   "p": 6500000
+  },
+  {
+   "en": "7th Zone, Al Gahez St., 130 m²",
+   "ar": "الحي السابع، شارع الجاحظ، 130 م²",
+   "m2": 130,
+   "p": 3500000
+  },
+  {
+   "en": "7th Zone, Mohamed Farid Abu Hadid St., 141 m²",
+   "ar": "الحي السابع، شارع محمد فريد أبو حديد، 141 م²",
+   "m2": 141,
+   "p": 3450000
   }
  ],
  "news": [
+  {
+   "en": "Naguib Sawiris warned that payment plans of 12 to 15 years expose developers to risk, with financing costs near 25% and permits taking about six months.",
+   "ar": "حذّر نجيب ساويرس من أن خطط السداد الممتدة من 12 إلى 15 عامًا تعرّض المطورين للمخاطر، في ظل تكلفة تمويل تقترب من 25% واستغراق التراخيص نحو ستة أشهر.",
+   "src": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/06/sawiris-warns-against-extended-payment-plans-calls-for-egypt-real-estate-market-reforms/",
+   "d": "2026-12-06"
+  },
+  {
+   "en": "Loans and credit facilities of six listed developers rose to about EGP 58bn by end-September 2026, from about EGP 40bn at end-2025.",
+   "ar": "ارتفعت قروض وتسهيلات ست شركات تطوير عقاري مدرجة إلى نحو 58 مليار جنيه بنهاية سبتمبر 2026، مقابل نحو 40 مليارًا بنهاية 2025.",
+   "src": "Property Plus",
+   "url": "https://propertypluseg.com/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%84%D8%A7%D9%81%D8%AA-%D9%84%D9%82%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-6-%D8%B4/",
+   "d": "2026-12-06"
+  },
   {
    "en": "Large developers are offering discounts of up to 64% and payment plans of up to 16 years as sales slow; analysts say smaller developers face the most pressure.",
    "ar": "تطرح شركات تطوير كبرى خصومات تصل إلى 64% وخطط سداد تمتد حتى 16 عامًا مع تباطؤ المبيعات، ويرى محللون أن المطورين الأصغر هم الأكثر تعرضًا للضغوط.",
@@ -123,25 +137,11 @@
    "src": "Cairo Mubasher",
    "url": "https://www.cairomubasher.com/259830",
    "d": "2026-12-02"
-  },
-  {
-   "en": "The pound gained about 2.5% against the dollar in November, with the central bank rate moving from 55.78 to 54.41 EGP per dollar.",
-   "ar": "ارتفع الجنيه بنحو 2.5% أمام الدولار خلال نوفمبر، إذ تراجع سعر البنك المركزي من 55.78 إلى 54.41 جنيه للدولار.",
-   "src": "Youlyou",
-   "url": "https://www.youlyou.com/107857",
-   "d": "2026-12-02"
-  },
-  {
-   "en": "A developer told Masrawy that property prices have risen about 10% since the start of 2026, and that the gap between prices and buyers' means is the main challenge.",
-   "ar": "قال مطور عقاري لموقع مصراوي إن أسعار العقارات ارتفعت نحو 10% منذ بداية 2026، وإن الفجوة بين الأسعار والقدرة الشرائية هي التحدي الأبرز.",
-   "src": "Masrawy",
-   "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/1/3087327/%D9%85%D8%B7%D9%88%D8%B1-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B1%D8%AA%D9%81%D8%B9%D8%AA-10-%D9%85%D9%86%D8%B0-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-2026-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-2027",
-   "d": "2026-12-01"
   }
  ],
  "outlook": {
-  "en": "Nasr City zone averages stay around EGP 26,000–35,500 per m², and older-zone listings show little change. Sales are slowing and big developers are competing with deep discounts and long payment plans. For a small developer, the main risks are weaker demand, building and finance costs with rates at 20–21%, and pending changes to reconciliation rules.",
-  "ar": "تبقى متوسطات سعر المتر في أحياء مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه، دون تغير يُذكر في عروض الأحياء القديمة. وتتباطأ المبيعات، فيما يتنافس كبار المطورين بخصومات كبيرة وخطط سداد طويلة. وأبرز المخاطر على المطور الصغير ضعف الطلب، وتكلفة البناء والتمويل مع فائدة عند 20–21%، والتعديلات المرتقبة على قواعد التصالح."
+  "en": "Nasr City averages hold at about EGP 26,000–35,500 per m², and 7th Zone listings average about EGP 27,600 per m² on Aqarmap. Sales are slower and large developers rely on discounts, long payment plans and more bank debt. For a small developer, the main risks are weak demand, financing costs near 25%, slow permits and pending changes to reconciliation rules.",
+  "ar": "تستقر متوسطات سعر المتر في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه، ويبلغ متوسط عروض الحي السابع نحو 27.6 ألف جنيه للمتر على عقارماب. وتتباطأ المبيعات، ويعتمد كبار المطورين على الخصومات وخطط السداد الطويلة وزيادة الاقتراض المصرفي. وأبرز المخاطر على المطور الصغير ضعف الطلب، وتكلفة تمويل تقترب من 25%، وبطء التراخيص، والتعديلات المرتقبة على قواعد التصالح."
  },
  "h": [
   {
@@ -281,6 +281,11 @@
   },
   {
    "d": "2026-12-06",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-07",
    "lo": 26000,
    "hi": 35500
   }
