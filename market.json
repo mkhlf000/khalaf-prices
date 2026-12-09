@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -47,55 +47,76 @@
  },
  "comps": [
   {
-   "en": "7th Zone, Al Khalifa Al Zaher St., 250 m²",
-   "ar": "الحي السابع، شارع الخليفة الظاهر، 250 م²",
+   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 100 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 100 م²",
+   "m2": 100,
+   "p": 2600000
+  },
+  {
+   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 245 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 245 م²",
+   "m2": 245,
+   "p": 6000000
+  },
+  {
+   "en": "7th Zone, Khedr El Touny St., 140 m²",
+   "ar": "الحي السابع، شارع خضر التوني، 140 م²",
+   "m2": 140,
+   "p": 4100000
+  },
+  {
+   "en": "7th Zone, near International Garden, 190 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، 190 م²",
+   "m2": 190,
+   "p": 5500000
+  },
+  {
+   "en": "7th Zone, near International Garden, 250 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، 250 م²",
    "m2": 250,
    "p": 7500000
   },
   {
-   "en": "7th Zone, Al Mahdi Ben Baraka St., 200 m²",
-   "ar": "الحي السابع، شارع المهدي بن بركة، 200 م²",
-   "m2": 200,
-   "p": 5800000
+   "en": "7th Zone, near International Garden, 320 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، 320 م²",
+   "m2": 320,
+   "p": 8500000
   },
   {
-   "en": "7th Zone, Abu Al Qasim Al Mahdi St., 160 m²",
-   "ar": "الحي السابع، شارع أبو القاسم المهدي، 160 م²",
-   "m2": 160,
-   "p": 4750000
+   "en": "7th Zone, 186 m²",
+   "ar": "الحي السابع، 186 م²",
+   "m2": 186,
+   "p": 7000000
   },
   {
-   "en": "7th Zone, Dr. Abdallah Al Araby St., 180 m²",
-   "ar": "الحي السابع، شارع الدكتور عبد الله العربي، 180 م²",
-   "m2": 180,
-   "p": 5500000
-  },
-  {
-   "en": "7th Zone, Dr. Mahmoud Ibrahim St., 175 m²",
-   "ar": "الحي السابع، شارع الدكتور محمود إبراهيم، 175 م²",
-   "m2": 175,
-   "p": 5600000
-  },
-  {
-   "en": "7th Zone, Ahmed Fahim St., 220 m²",
-   "ar": "الحي السابع، شارع أحمد فهيم، 220 م²",
+   "en": "7th Zone, 220 m²",
+   "ar": "الحي السابع، 220 م²",
    "m2": 220,
-   "p": 6500000
-  },
-  {
-   "en": "7th Zone, Al Gahez St., 130 m²",
-   "ar": "الحي السابع، شارع الجاحظ، 130 م²",
-   "m2": 130,
-   "p": 3500000
-  },
-  {
-   "en": "7th Zone, Mohamed Farid Abu Hadid St., 141 m²",
-   "ar": "الحي السابع، شارع محمد فريد أبو حديد، 141 م²",
-   "m2": 141,
-   "p": 3450000
+   "p": 7200000
   }
  ],
  "news": [
+  {
+   "en": "The Central Bank of Egypt quoted the dollar at EGP 53.94 to buy and 54.08 to sell on 9 December, keeping the pound steady.",
+   "ar": "سجّل الدولار في البنك المركزي المصري 53.94 جنيه للشراء و54.08 جنيه للبيع يوم 9 ديسمبر، مع استقرار سعر الجنيه.",
+   "src": "Cairo Mubasher",
+   "url": "https://www.cairomubasher.com/264886",
+   "d": "2026-12-09"
+  },
+  {
+   "en": "The ten largest developers booked about EGP 1.07 trillion of contracted sales, or about 73,920 units, in the first nine months of 2026.",
+   "ar": "حققت أكبر عشر شركات تطوير عقاري مبيعات تعاقدية بنحو 1.07 تريليون جنيه، أي نحو 73,920 وحدة، خلال الأشهر التسعة الأولى من 2026.",
+   "src": "Egy In",
+   "url": "https://www.egyin.com/article/165326/1-07-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A3%D9%83%D8%A8%D8%B1-10",
+   "d": "2026-12-08"
+  },
+  {
+   "en": "The central bank's last 2026 rate meeting is on 17 December; rates stand at 20% deposit and 21% lending after a 1-point hike on 29 October.",
+   "ar": "يعقد البنك المركزي آخر اجتماعاته لعام 2026 في 17 ديسمبر، وعائدا الإيداع والإقراض عند 20% و21% بعد رفعهما نقطة مئوية في 29 أكتوبر.",
+   "src": "Egy In",
+   "url": "https://www.egyin.com/article/165293/%D9%85%D9%88%D8%B9%D8%AF-%D8%A2%D8%AE%D8%B1-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%84%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-2026-%D9%84%D8%AD%D8%B3%D9%85",
+   "d": "2026-12-07"
+  },
   {
    "en": "104 developers submitted about 137 bids for 17 land plots in a partnership scheme for about 20,000 limited-income units; buyers get 20-year mortgages at 8%.",
    "ar": "تقدّمت 104 شركات تطوير بنحو 137 طلبًا على 17 قطعة أرض ضمن شراكة لبناء نحو 20 ألف وحدة لمحدودي الدخل، مع تمويل عقاري للمشترين لمدة 20 عامًا بفائدة 8%.",
@@ -116,32 +137,11 @@
    "src": "Property Plus",
    "url": "https://propertypluseg.com/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%84%D8%A7%D9%81%D8%AA-%D9%84%D9%82%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-6-%D8%B4/",
    "d": "2026-12-06"
-  },
-  {
-   "en": "Urban inflation was 12.7% in October; November data is due on 10 December and the central bank meets on 17 December, with deposit and lending rates at 20% and 21%.",
-   "ar": "بلغ التضخم في المدن 12.7% في أكتوبر، وتصدر بيانات نوفمبر في 10 ديسمبر، ويجتمع البنك المركزي في 17 ديسمبر وعائدا الإيداع والإقراض عند 20% و21%.",
-   "src": "Al Ain",
-   "url": "https://al-ain.com/article/egypt-inflation-rate-november-2026-release-date",
-   "d": "2026-12-05"
-  },
-  {
-   "en": "Large developers are offering discounts of up to 64% and payment plans of up to 16 years as sales slow; analysts say smaller developers face the most pressure.",
-   "ar": "تطرح شركات تطوير كبرى خصومات تصل إلى 64% وخطط سداد تمتد حتى 16 عامًا مع تباطؤ المبيعات، ويرى محللون أن المطورين الأصغر هم الأكثر تعرضًا للضغوط.",
-   "src": "Egy In",
-   "url": "https://www.egyin.com/article/164817/%C2%AB%D8%B7%D9%88%D9%82-%D9%86%D8%AC%D8%A7%D8%A9-%D9%84%D9%84%D8%B3%D9%88%D9%82-%D8%A3%D9%85-%D9%81%D8%AE-%D9%85%D8%A7%D9%84%D9%8A%C2%BB-%D8%B7%D8%B1%D8%AD",
-   "d": "2026-12-05"
-  },
-  {
-   "en": "Parliament's housing committee discussed an evaluation of the building-violations reconciliation law (Law 187 of 2023).",
-   "ar": "ناقشت لجنة الإسكان بمجلس النواب تقييم قانون التصالح في مخالفات البناء رقم 187 لسنة 2023.",
-   "src": "Ahl Masr News",
-   "url": "https://ahlmasrnews.com/news/economy/13509208/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%A3%D9%86%D8%B4%D8%B7%D8%A9",
-   "d": "2026-12-04"
   }
  ],
  "outlook": {
-  "en": "Nasr City averages hold at about EGP 26,000–35,500 per m², with no new dated price data today. Sales are slower and large developers lean on discounts, long payment plans and more bank debt. For a small developer, the main risks are weak demand, borrowing costs near 21%, the inflation reading due on 10 December and the rate decision on 17 December.",
-  "ar": "تستقر متوسطات سعر المتر في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه، دون بيانات أسعار مؤرخة جديدة اليوم. وتتباطأ المبيعات، ويعتمد كبار المطورين على الخصومات وخطط السداد الطويلة وزيادة الاقتراض المصرفي. وأبرز المخاطر على المطور الصغير ضعف الطلب، وتكلفة اقتراض تقترب من 21%، وبيانات التضخم المنتظرة في 10 ديسمبر، وقرار الفائدة في 17 ديسمبر."
+  "en": "Nasr City averages stay at about EGP 26,000–35,500 per m², and 7th Zone listings ask EGP 2.5–8.5 million for 90–320 m² units. Sales are concentrated among the largest developers. For a small developer, the main risks are borrowing costs of 21%, November inflation data due on 10 December and the rate decision on 17 December.",
+  "ar": "تستقر متوسطات سعر المتر في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه، وتُعرض شقق الحي السابع بين 2.5 و8.5 مليون جنيه لمساحات من 90 إلى 320 مترًا. وتتركز المبيعات لدى كبار المطورين. وأبرز المخاطر على المطور الصغير تكلفة اقتراض عند 21%، وبيانات تضخم نوفمبر المنتظرة في 10 ديسمبر، وقرار الفائدة في 17 ديسمبر."
  },
  "h": [
   {
@@ -291,6 +291,11 @@
   },
   {
    "d": "2026-12-08",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-09",
    "lo": 26000,
    "hi": 35500
   }
