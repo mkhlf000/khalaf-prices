@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -97,11 +97,18 @@
  ],
  "news": [
   {
-   "en": "The Central Bank of Egypt quoted the dollar at EGP 53.94 to buy and 54.08 to sell on 9 December, keeping the pound steady.",
-   "ar": "سجّل الدولار في البنك المركزي المصري 53.94 جنيه للشراء و54.08 جنيه للبيع يوم 9 ديسمبر، مع استقرار سعر الجنيه.",
-   "src": "Cairo Mubasher",
-   "url": "https://www.cairomubasher.com/264886",
-   "d": "2026-12-09"
+   "en": "Fuel prices rose from 10 December: petrol 92 is now EGP 24.50 a litre, diesel EGP 22.50 and the household gas cylinder EGP 300, citing higher oil costs.",
+   "ar": "رُفعت أسعار الوقود اعتبارًا من 10 ديسمبر، فأصبح لتر بنزين 92 بسعر 24.50 جنيه والسولار 22.50 جنيه وأسطوانة البوتاجاز المنزلية 300 جنيه، بسبب ارتفاع تكلفة النفط.",
+   "src": "Al Mal",
+   "url": "https://almalnews.com/2152891/%D8%A8%D9%86%D8%B2%D9%8A%D9%86-92-%D8%A8%D9%8024-5-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1/",
+   "d": "2026-12-10"
+  },
+  {
+   "en": "A Reuters poll expected annual inflation to rise to 13.1% in November from 12.7% in October, with official data due on 10 December.",
+   "ar": "توقع استطلاع لرويترز ارتفاع التضخم السنوي إلى 13.1% في نوفمبر مقابل 12.7% في أكتوبر، على أن تصدر البيانات الرسمية في 10 ديسمبر.",
+   "src": "Egy In",
+   "url": "https://www.egyin.com/article/165424/%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1",
+   "d": "2026-12-08"
   },
   {
    "en": "The ten largest developers booked about EGP 1.07 trillion of contracted sales, or about 73,920 units, in the first nine months of 2026.",
@@ -130,18 +137,11 @@
    "src": "Daily News Egypt",
    "url": "https://dailynewsegypt.com/2026/12/06/sawiris-warns-against-extended-payment-plans-calls-for-egypt-real-estate-market-reforms/",
    "d": "2026-12-06"
-  },
-  {
-   "en": "Loans and credit facilities of six listed developers rose to about EGP 58bn by end-September 2026, from about EGP 40bn at end-2025.",
-   "ar": "ارتفعت قروض وتسهيلات ست شركات تطوير عقاري مدرجة إلى نحو 58 مليار جنيه بنهاية سبتمبر 2026، مقابل نحو 40 مليارًا بنهاية 2025.",
-   "src": "Property Plus",
-   "url": "https://propertypluseg.com/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D9%84%D8%A7%D9%81%D8%AA-%D9%84%D9%82%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-6-%D8%B4/",
-   "d": "2026-12-06"
   }
  ],
  "outlook": {
-  "en": "Nasr City averages stay at about EGP 26,000–35,500 per m², and 7th Zone listings ask EGP 2.5–8.5 million for 90–320 m² units. Sales are concentrated among the largest developers. For a small developer, the main risks are borrowing costs of 21%, November inflation data due on 10 December and the rate decision on 17 December.",
-  "ar": "تستقر متوسطات سعر المتر في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه، وتُعرض شقق الحي السابع بين 2.5 و8.5 مليون جنيه لمساحات من 90 إلى 320 مترًا. وتتركز المبيعات لدى كبار المطورين. وأبرز المخاطر على المطور الصغير تكلفة اقتراض عند 21%، وبيانات تضخم نوفمبر المنتظرة في 10 ديسمبر، وقرار الفائدة في 17 ديسمبر."
+  "en": "Nasr City averages hold at about EGP 26,000–35,500 per m², with no new dated price data this week. Costs are rising: fuel prices went up on 10 December and inflation is expected to have edged up in November. For a small developer, the main risks are higher transport and building costs, borrowing near 21%, and the rate decision on 17 December.",
+  "ar": "تستقر متوسطات سعر المتر في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه، دون بيانات أسعار جديدة مؤرخة هذا الأسبوع. وترتفع التكاليف، إذ زادت أسعار الوقود في 10 ديسمبر ويُتوقع ارتفاع التضخم في نوفمبر. وأبرز المخاطر على المطور الصغير زيادة تكلفة النقل والبناء، واقتراض بفائدة تقارب 21%، وقرار الفائدة في 17 ديسمبر."
  },
  "h": [
   {
@@ -296,6 +296,11 @@
   },
   {
    "d": "2026-12-09",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-10",
    "lo": 26000,
    "hi": 35500
   }
