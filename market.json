@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -97,6 +97,27 @@
  ],
  "news": [
   {
+   "en": "Official data show annual inflation rose to 14.1% in November from 12% in October; prices rose 1.7% in the month and actual housing rents were up 26.2% on a year earlier.",
+   "ar": "أظهرت البيانات الرسمية ارتفاع التضخم السنوي إلى 14.1% في نوفمبر مقابل 12% في أكتوبر، مع زيادة شهرية 1.7%، وارتفاع الإيجارات الفعلية للمساكن 26.2% على أساس سنوي.",
+   "src": "Cairo24",
+   "url": "https://www.cairo24.com/2544306",
+   "d": "2026-12-10"
+  },
+  {
+   "en": "The building materials trade division said the fuel increase should not directly raise cement production costs, but expects freight to rise about EGP 100 per ton; cement sells at EGP 4,000–4,200 per ton.",
+   "ar": "قالت شعبة مواد البناء إن زيادة الوقود لن ترفع تكلفة إنتاج الأسمنت مباشرة، لكنها تتوقع زيادة النقل بنحو 100 جنيه للطن، فيما يتراوح سعر الأسمنت بين 4,000 و4,200 جنيه للطن.",
+   "src": "Al Mal",
+   "url": "https://almalnews.com/2153100/%D8%B4%D8%B9%D8%A8%D8%A9-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%84%D9%86/",
+   "d": "2026-12-10"
+  },
+  {
+   "en": "The same division expects transport costs for building materials to rise 20–25% and steel mills to issue new price lists soon, without giving a figure.",
+   "ar": "تتوقع الشعبة نفسها ارتفاع تكلفة نقل مواد البناء بنسبة 20 إلى 25%، وإصدار مصانع الحديد قوائم أسعار جديدة قريبًا، دون تحديد نسبة الزيادة.",
+   "src": "Ahl Masr",
+   "url": "https://ahlmasrnews.com/news/economy/13510281/%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF",
+   "d": "2026-12-10"
+  },
+  {
    "en": "Fuel prices rose from 10 December: petrol 92 is now EGP 24.50 a litre, diesel EGP 22.50 and the household gas cylinder EGP 300, citing higher oil costs.",
    "ar": "رُفعت أسعار الوقود اعتبارًا من 10 ديسمبر، فأصبح لتر بنزين 92 بسعر 24.50 جنيه والسولار 22.50 جنيه وأسطوانة البوتاجاز المنزلية 300 جنيه، بسبب ارتفاع تكلفة النفط.",
    "src": "Al Mal",
@@ -104,31 +125,10 @@
    "d": "2026-12-10"
   },
   {
-   "en": "A Reuters poll expected annual inflation to rise to 13.1% in November from 12.7% in October, with official data due on 10 December.",
-   "ar": "توقع استطلاع لرويترز ارتفاع التضخم السنوي إلى 13.1% في نوفمبر مقابل 12.7% في أكتوبر، على أن تصدر البيانات الرسمية في 10 ديسمبر.",
-   "src": "Egy In",
-   "url": "https://www.egyin.com/article/165424/%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1",
-   "d": "2026-12-08"
-  },
-  {
-   "en": "The ten largest developers booked about EGP 1.07 trillion of contracted sales, or about 73,920 units, in the first nine months of 2026.",
-   "ar": "حققت أكبر عشر شركات تطوير عقاري مبيعات تعاقدية بنحو 1.07 تريليون جنيه، أي نحو 73,920 وحدة، خلال الأشهر التسعة الأولى من 2026.",
-   "src": "Egy In",
-   "url": "https://www.egyin.com/article/165326/1-07-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AC%D9%86%D9%8A%D9%87-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A3%D9%83%D8%A8%D8%B1-10",
-   "d": "2026-12-08"
-  },
-  {
    "en": "The central bank's last 2026 rate meeting is on 17 December; rates stand at 20% deposit and 21% lending after a 1-point hike on 29 October.",
    "ar": "يعقد البنك المركزي آخر اجتماعاته لعام 2026 في 17 ديسمبر، وعائدا الإيداع والإقراض عند 20% و21% بعد رفعهما نقطة مئوية في 29 أكتوبر.",
    "src": "Egy In",
    "url": "https://www.egyin.com/article/165293/%D9%85%D9%88%D8%B9%D8%AF-%D8%A2%D8%AE%D8%B1-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%84%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-2026-%D9%84%D8%AD%D8%B3%D9%85",
-   "d": "2026-12-07"
-  },
-  {
-   "en": "104 developers submitted about 137 bids for 17 land plots in a partnership scheme for about 20,000 limited-income units; buyers get 20-year mortgages at 8%.",
-   "ar": "تقدّمت 104 شركات تطوير بنحو 137 طلبًا على 17 قطعة أرض ضمن شراكة لبناء نحو 20 ألف وحدة لمحدودي الدخل، مع تمويل عقاري للمشترين لمدة 20 عامًا بفائدة 8%.",
-   "src": "Al Borsa",
-   "url": "https://alborsaanews.com/2026/12/07/2011873",
    "d": "2026-12-07"
   },
   {
@@ -140,8 +140,8 @@
   }
  ],
  "outlook": {
-  "en": "Nasr City averages hold at about EGP 26,000–35,500 per m², with no new dated price data this week. Costs are rising: fuel prices went up on 10 December and inflation is expected to have edged up in November. For a small developer, the main risks are higher transport and building costs, borrowing near 21%, and the rate decision on 17 December.",
-  "ar": "تستقر متوسطات سعر المتر في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه، دون بيانات أسعار جديدة مؤرخة هذا الأسبوع. وترتفع التكاليف، إذ زادت أسعار الوقود في 10 ديسمبر ويُتوقع ارتفاع التضخم في نوفمبر. وأبرز المخاطر على المطور الصغير زيادة تكلفة النقل والبناء، واقتراض بفائدة تقارب 21%، وقرار الفائدة في 17 ديسمبر."
+  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and 7th Zone listings are unchanged this week. Costs are moving up: inflation jumped to 14.1% in November, fuel rose on 10 December, and traders expect higher freight and new steel price lists. The main risks for a small developer are rising building costs, borrowing near 21%, and the rate decision on 17 December.",
+  "ar": "تستقر أسعار الطلب في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه للمتر، ولم تتغير عروض الحي السابع هذا الأسبوع. وتتجه التكاليف إلى الارتفاع، إذ قفز التضخم إلى 14.1% في نوفمبر، وزادت أسعار الوقود في 10 ديسمبر، ويتوقع التجار ارتفاع النقل وقوائم أسعار جديدة للحديد. وأبرز المخاطر على المطور الصغير ارتفاع تكلفة البناء، واقتراض بفائدة تقارب 21%، وقرار الفائدة في 17 ديسمبر."
  },
  "h": [
   {
@@ -301,6 +301,11 @@
   },
   {
    "d": "2026-12-10",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-11",
    "lo": 26000,
    "hi": 35500
   }
