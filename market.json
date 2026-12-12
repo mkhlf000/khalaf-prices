@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -65,37 +65,51 @@
    "p": 4100000
   },
   {
-   "en": "7th Zone, near International Garden, 190 m²",
-   "ar": "الحي السابع، قرب الحديقة الدولية، 190 م²",
-   "m2": 190,
-   "p": 5500000
+   "en": "7th Zone, Ibrahim Abu El Naga St., 110 m²",
+   "ar": "الحي السابع، شارع إبراهيم أبو النجا، 110 م²",
+   "m2": 110,
+   "p": 3600000
   },
   {
-   "en": "7th Zone, near International Garden, 250 m²",
-   "ar": "الحي السابع، قرب الحديقة الدولية، 250 م²",
-   "m2": 250,
-   "p": 7500000
+   "en": "7th Zone, 205 m²",
+   "ar": "الحي السابع، 205 م²",
+   "m2": 205,
+   "p": 7000000
   },
   {
-   "en": "7th Zone, near International Garden, 320 m²",
-   "ar": "الحي السابع، قرب الحديقة الدولية، 320 م²",
-   "m2": 320,
-   "p": 8500000
+   "en": "7th Zone, near International Garden, 185 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، 185 م²",
+   "m2": 185,
+   "p": 5700000
   },
   {
-   "en": "7th Zone, 186 m²",
-   "ar": "الحي السابع، 186 م²",
+   "en": "7th Zone, Abbas El Akkad St., 186 m²",
+   "ar": "الحي السابع، شارع عباس العقاد، 186 م²",
    "m2": 186,
    "p": 7000000
   },
   {
-   "en": "7th Zone, 220 m²",
-   "ar": "الحي السابع، 220 م²",
-   "m2": 220,
-   "p": 7200000
+   "en": "8th Zone, near International Garden, 320 m²",
+   "ar": "الحي الثامن، قرب الحديقة الدولية، 320 م²",
+   "m2": 320,
+   "p": 8500000
   }
  ],
  "news": [
+  {
+   "en": "Five of six experts surveyed expect the central bank to hold rates at 20% deposit and 21% lending on 17 December; BMI forecasts 5 points of cuts during 2027.",
+   "ar": "يتوقع خمسة من ستة خبراء استطلعت آراؤهم أن يثبّت البنك المركزي عائدي الإيداع والإقراض عند 20% و21% في 17 ديسمبر، فيما تتوقع BMI خفضها 5 نقاط خلال 2027.",
+   "src": "Al Eqaria",
+   "url": "https://www.aleqaria.com.eg/post/details/361514/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-08558",
+   "d": "2026-12-10"
+  },
+  {
+   "en": "A market expert says prices are correcting after weaker sales since 2024: some developers now offer 10–15 year plans, and one large developer gave cash discounts of up to 45%.",
+   "ar": "قال خبير عقاري إن الأسعار تمر بتصحيح بعد تراجع المبيعات منذ 2024، إذ تقدم بعض الشركات خطط سداد من 10 إلى 15 عامًا، ومنح مطور كبير خصمًا نقديًا يصل إلى 45%.",
+   "src": "Property Plus",
+   "url": "https://propertypluseg.com/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%A7%D8%AC%D8%AF-%D8%B9%D8%B1%D9%88%D8%B6-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%AE%D8%B5%D9%88%D9%85%D8%A7%D8%AA-%D8%AA%D8%B5%D9%84-%D8%A5/",
+   "d": "2026-12-10"
+  },
   {
    "en": "Official data show annual inflation rose to 14.1% in November from 12% in October; prices rose 1.7% in the month and actual housing rents were up 26.2% on a year earlier.",
    "ar": "أظهرت البيانات الرسمية ارتفاع التضخم السنوي إلى 14.1% في نوفمبر مقابل 12% في أكتوبر، مع زيادة شهرية 1.7%، وارتفاع الإيجارات الفعلية للمساكن 26.2% على أساس سنوي.",
@@ -111,25 +125,11 @@
    "d": "2026-12-10"
   },
   {
-   "en": "The same division expects transport costs for building materials to rise 20–25% and steel mills to issue new price lists soon, without giving a figure.",
-   "ar": "تتوقع الشعبة نفسها ارتفاع تكلفة نقل مواد البناء بنسبة 20 إلى 25%، وإصدار مصانع الحديد قوائم أسعار جديدة قريبًا، دون تحديد نسبة الزيادة.",
-   "src": "Ahl Masr",
-   "url": "https://ahlmasrnews.com/news/economy/13510281/%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF",
-   "d": "2026-12-10"
-  },
-  {
    "en": "Fuel prices rose from 10 December: petrol 92 is now EGP 24.50 a litre, diesel EGP 22.50 and the household gas cylinder EGP 300, citing higher oil costs.",
    "ar": "رُفعت أسعار الوقود اعتبارًا من 10 ديسمبر، فأصبح لتر بنزين 92 بسعر 24.50 جنيه والسولار 22.50 جنيه وأسطوانة البوتاجاز المنزلية 300 جنيه، بسبب ارتفاع تكلفة النفط.",
    "src": "Al Mal",
    "url": "https://almalnews.com/2152891/%D8%A8%D9%86%D8%B2%D9%8A%D9%86-92-%D8%A8%D9%8024-5-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1/",
    "d": "2026-12-10"
-  },
-  {
-   "en": "The central bank's last 2026 rate meeting is on 17 December; rates stand at 20% deposit and 21% lending after a 1-point hike on 29 October.",
-   "ar": "يعقد البنك المركزي آخر اجتماعاته لعام 2026 في 17 ديسمبر، وعائدا الإيداع والإقراض عند 20% و21% بعد رفعهما نقطة مئوية في 29 أكتوبر.",
-   "src": "Egy In",
-   "url": "https://www.egyin.com/article/165293/%D9%85%D9%88%D8%B9%D8%AF-%D8%A2%D8%AE%D8%B1-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%84%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-2026-%D9%84%D8%AD%D8%B3%D9%85",
-   "d": "2026-12-07"
   },
   {
    "en": "Naguib Sawiris warned that payment plans of 12 to 15 years expose developers to risk, with financing costs near 25% and permits taking about six months.",
@@ -140,8 +140,8 @@
   }
  ],
  "outlook": {
-  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and 7th Zone listings are unchanged this week. Costs are moving up: inflation jumped to 14.1% in November, fuel rose on 10 December, and traders expect higher freight and new steel price lists. The main risks for a small developer are rising building costs, borrowing near 21%, and the rate decision on 17 December.",
-  "ar": "تستقر أسعار الطلب في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه للمتر، ولم تتغير عروض الحي السابع هذا الأسبوع. وتتجه التكاليف إلى الارتفاع، إذ قفز التضخم إلى 14.1% في نوفمبر، وزادت أسعار الوقود في 10 ديسمبر، ويتوقع التجار ارتفاع النقل وقوائم أسعار جديدة للحديد. وأبرز المخاطر على المطور الصغير ارتفاع تكلفة البناء، واقتراض بفائدة تقارب 21%، وقرار الفائدة في 17 ديسمبر."
+  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and 7th Zone listings are steady this week. Costs keep rising after November inflation of 14.1% and the December fuel increase, while developers elsewhere offer longer plans and discounts to sell. The main risks for a small developer are building costs, borrowing near 21%, and the rate decision on 17 December.",
+  "ar": "تستقر أسعار الطلب في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه للمتر، وتبقى عروض الحي السابع مستقرة هذا الأسبوع. وتواصل التكاليف الارتفاع بعد تضخم بلغ 14.1% في نوفمبر وزيادة الوقود في ديسمبر، بينما يلجأ مطورون في مناطق أخرى إلى إطالة فترات السداد ومنح الخصومات لتنشيط المبيعات. وأبرز المخاطر على المطور الصغير تكلفة البناء، والاقتراض بفائدة تقارب 21%، وقرار الفائدة في 17 ديسمبر."
  },
  "h": [
   {
@@ -306,6 +306,11 @@
   },
   {
    "d": "2026-12-11",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-12",
    "lo": 26000,
    "hi": 35500
   }
