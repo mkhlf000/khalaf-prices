@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -97,6 +97,13 @@
  ],
  "news": [
   {
+   "en": "After fuel prices rose about 10%, market figures expect price rises in 2027: one sees 5–7% in the first half, another up to 25%; some developers may shorten plans from 10 to 8 years.",
+   "ar": "بعد ارتفاع أسعار الوقود بنحو 10%، يتوقع عاملون في السوق زيادة الأسعار في 2027، إذ يرى أحدهم ارتفاعًا بين 5% و7% في النصف الأول، ويرى آخر زيادة تصل إلى 25%، وقد يقصّر بعض المطورين خطط السداد من 10 إلى 8 سنوات.",
+   "src": "Erem Business",
+   "url": "https://www.erembusiness.com/realestate/rhjnh2t",
+   "d": "2026-12-13"
+  },
+  {
    "en": "Five of six experts surveyed expect the central bank to hold rates at 20% deposit and 21% lending on 17 December; BMI forecasts 5 points of cuts during 2027.",
    "ar": "يتوقع خمسة من ستة خبراء استطلعت آراؤهم أن يثبّت البنك المركزي عائدي الإيداع والإقراض عند 20% و21% في 17 ديسمبر، فيما تتوقع BMI خفضها 5 نقاط خلال 2027.",
    "src": "Al Eqaria",
@@ -130,18 +137,11 @@
    "src": "Al Mal",
    "url": "https://almalnews.com/2152891/%D8%A8%D9%86%D8%B2%D9%8A%D9%86-92-%D8%A8%D9%8024-5-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1/",
    "d": "2026-12-10"
-  },
-  {
-   "en": "Naguib Sawiris warned that payment plans of 12 to 15 years expose developers to risk, with financing costs near 25% and permits taking about six months.",
-   "ar": "حذّر نجيب ساويرس من أن خطط السداد الممتدة من 12 إلى 15 عامًا تعرّض المطورين للمخاطر، في ظل تكلفة تمويل تقترب من 25% واستغراق التراخيص نحو ستة أشهر.",
-   "src": "Daily News Egypt",
-   "url": "https://dailynewsegypt.com/2026/12/06/sawiris-warns-against-extended-payment-plans-calls-for-egypt-real-estate-market-reforms/",
-   "d": "2026-12-06"
   }
  ],
  "outlook": {
-  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and 7th Zone listings are steady this week. Costs keep rising after November inflation of 14.1% and the December fuel increase, while developers elsewhere offer longer plans and discounts to sell. The main risks for a small developer are building costs, borrowing near 21%, and the rate decision on 17 December.",
-  "ar": "تستقر أسعار الطلب في مدينة نصر عند نحو 26 إلى 35.5 ألف جنيه للمتر، وتبقى عروض الحي السابع مستقرة هذا الأسبوع. وتواصل التكاليف الارتفاع بعد تضخم بلغ 14.1% في نوفمبر وزيادة الوقود في ديسمبر، بينما يلجأ مطورون في مناطق أخرى إلى إطالة فترات السداد ومنح الخصومات لتنشيط المبيعات. وأبرز المخاطر على المطور الصغير تكلفة البناء، والاقتراض بفائدة تقارب 21%، وقرار الفائدة في 17 ديسمبر."
+  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², with no new 7th Zone data today. Costs are climbing after November inflation above 14% and the December fuel rise, and market figures expect further price rises in 2027. The main risks for a small developer are higher material and transport costs, borrowing near 25% and the outcome of the 17 December rate decision.",
+  "ar": "تستقر أسعار الطرح في مدينة نصر عند نحو 26,000 إلى 35,500 جنيه للمتر، دون بيانات جديدة عن الحي السابع اليوم. وتتصاعد التكاليف بعد تجاوز التضخم 14% في نوفمبر وزيادة الوقود في ديسمبر، ويتوقع عاملون في السوق مزيدًا من ارتفاع الأسعار في 2027. وأبرز المخاطر على المطور الصغير ارتفاع تكلفة المواد والنقل، وتكلفة اقتراض تقترب من 25% ونتيجة قرار الفائدة المرتقب في 17 ديسمبر."
  },
  "h": [
   {
@@ -311,6 +311,11 @@
   },
   {
    "d": "2026-12-12",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-13",
    "lo": 26000,
    "hi": 35500
   }
