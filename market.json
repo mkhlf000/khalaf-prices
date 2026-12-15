@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -53,16 +53,10 @@
    "p": 2600000
   },
   {
-   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 245 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 245 م²",
-   "m2": 245,
-   "p": 6000000
-  },
-  {
-   "en": "7th Zone, Khedr El Touny St., 140 m²",
-   "ar": "الحي السابع، شارع خضر التوني، 140 م²",
-   "m2": 140,
-   "p": 4100000
+   "en": "7th Zone, Taha El Dinary St., 100 m²",
+   "ar": "الحي السابع، شارع طه الديناري، 100 م²",
+   "m2": 100,
+   "p": 2750000
   },
   {
    "en": "7th Zone, Ibrahim Abu El Naga St., 110 m²",
@@ -71,14 +65,14 @@
    "p": 3600000
   },
   {
-   "en": "7th Zone, 205 m²",
-   "ar": "الحي السابع، 205 م²",
-   "m2": 205,
-   "p": 7000000
+   "en": "7th Zone, Khedr El Touny St., 140 m²",
+   "ar": "الحي السابع، شارع خضر التوني، 140 م²",
+   "m2": 140,
+   "p": 4100000
   },
   {
-   "en": "7th Zone, near International Garden, 185 m²",
-   "ar": "الحي السابع، قرب الحديقة الدولية، 185 م²",
+   "en": "7th Zone, Abbas El Akkad St., near International Garden, 185 m²",
+   "ar": "الحي السابع، شارع عباس العقاد قرب الحديقة الدولية، 185 م²",
    "m2": 185,
    "p": 5700000
   },
@@ -89,6 +83,12 @@
    "p": 7000000
   },
   {
+   "en": "7th Zone, Omar Lotfy St., International Garden, 220 m²",
+   "ar": "الحي السابع، شارع عمر لطفي، الحديقة الدولية، 220 م²",
+   "m2": 220,
+   "p": 7250000
+  },
+  {
    "en": "8th Zone, near International Garden, 320 m²",
    "ar": "الحي الثامن، قرب الحديقة الدولية، 320 م²",
    "m2": 320,
@@ -97,10 +97,17 @@
  ],
  "news": [
   {
-   "en": "Social housing units built with private developers in 8 new cities will be offered in January 2027 at up to EGP 1.25–1.35 million, with 8% mortgages over up to 20 years.",
-   "ar": "تُطرح في يناير 2027 وحدات إسكان اجتماعي بالشراكة مع مطورين من القطاع الخاص في 8 مدن جديدة، بسعر أقصى بين 1.25 و1.35 مليون جنيه، وبتمويل عقاري بفائدة 8% لمدة تصل إلى 20 عامًا.",
-   "src": "Masrawy",
-   "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/13/3093145/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%B7%D8%B1%D8%AD-%D8%B4%D9%82%D9%82-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D8%A8%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1",
+   "en": "Developers surveyed by Al Borsa expect 2027 prices to rise 10–20% at most, driven by costs rather than demand; JLL put 2026 increases at about 2–3.6%.",
+   "ar": "يتوقع مطورون استطلعت آراءهم جريدة البورصة ارتفاع الأسعار في 2027 بنسبة تصل إلى 10–20% بدافع التكاليف لا الطلب، فيما قدّرت JLL زيادات 2026 بنحو 2–3.6%.",
+   "src": "Al Borsa",
+   "url": "https://alborsaanews.com/2026/12/14/2013419",
+   "d": "2026-12-14"
+  },
+  {
+   "en": "In a Bloomberg survey, 6 of 9 banks and brokerages expect the central bank to hold rates on 17 December; 3 expect a 1-point hike after inflation picked up.",
+   "ar": "في استطلاع لبلومبرغ، توقعت 6 من 9 بنوك وشركات وساطة أن يثبّت البنك المركزي الفائدة في 17 ديسمبر، بينما توقعت 3 رفعها نقطة مئوية بعد تسارع التضخم.",
+   "src": "Cairo 24",
+   "url": "https://www.cairo24.com/2545893",
    "d": "2026-12-13"
   },
   {
@@ -118,17 +125,10 @@
    "d": "2026-12-11"
   },
   {
-   "en": "EFG Hermes expects urban inflation near 16% in December, up from 14.3% in November, after the fuel rise and a weaker pound.",
-   "ar": "تتوقع EFG Hermes أن يقترب التضخم في المدن من 16% في ديسمبر، مقابل 14.3% في نوفمبر، بعد زيادة أسعار الوقود وتراجع الجنيه.",
-   "src": "Rio Times",
-   "url": "https://www.riotimesonline.com/egypt-december-inflation-forecast-16-percent/",
-   "d": "2026-12-10"
-  },
-  {
-   "en": "Five of six experts surveyed expect the central bank to hold rates at 20% deposit and 21% lending on 17 December; BMI forecasts 5 points of cuts during 2027.",
-   "ar": "يتوقع خمسة من ستة خبراء استطلعت آراؤهم أن يثبّت البنك المركزي عائدي الإيداع والإقراض عند 20% و21% في 17 ديسمبر، فيما تتوقع BMI خفضها 5 نقاط خلال 2027.",
-   "src": "Al Eqaria",
-   "url": "https://www.aleqaria.com.eg/post/details/361514/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-08558",
+   "en": "Annual urban inflation rose to 14.3% in November from 12.7% in October, according to CAPMAS; monthly inflation was 1.7%.",
+   "ar": "ارتفع التضخم السنوي في المدن إلى 14.3% في نوفمبر مقابل 12.7% في أكتوبر، وفق الجهاز المركزي للتعبئة العامة والإحصاء، وبلغ التضخم الشهري 1.7%.",
+   "src": "Masrawy",
+   "url": "https://www.masrawy.com/news/news_economy/details/2026/12/10/3091856/%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%81%D9%8A-%D9%85%D8%AF%D9%86-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A5%D9%84%D9%89-14-3-%D8%AE%D9%84%D8%A7%D9%84-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
    "d": "2026-12-10"
   },
   {
@@ -140,8 +140,8 @@
   }
  ],
  "outlook": {
-  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and 7th Zone listings are unchanged. Costs and inflation are rising after the December fuel increase, while developers compete with deep discounts and long plans as demand stays weak. The main risks for a small developer are higher building and transport costs, borrowing near 25% and the 17 December rate decision.",
-  "ar": "تستقر أسعار الطرح في مدينة نصر عند نحو 26,000 إلى 35,500 جنيه للمتر، دون تغير في إعلانات الحي السابع. وترتفع التكاليف والتضخم بعد زيادة الوقود في ديسمبر، بينما يتنافس المطورون بخصومات كبيرة وخطط سداد طويلة مع ضعف الطلب. وأبرز المخاطر على المطور الصغير ارتفاع تكاليف البناء والنقل، والاقتراض بفائدة تقارب 25%، وقرار الفائدة في 17 ديسمبر."
+  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and current 7th Zone listings sit inside that range. Developers expect 2027 increases to follow costs rather than demand, as urban inflation rose to 14.3% and cement and transport costs climb. The main risks for a small developer are rising costs, weak demand and a possible rate hike on 17 December.",
+  "ar": "تستقر أسعار الطرح في مدينة نصر عند نحو 26,000 إلى 35,500 جنيه للمتر، وتقع إعلانات الحي السابع الحالية ضمن هذا النطاق. ويتوقع المطورون أن تتبع زيادات 2027 التكاليف لا الطلب، مع ارتفاع التضخم في المدن إلى 14.3% وصعود تكاليف الأسمنت والنقل. وأبرز المخاطر على المطور الصغير ارتفاع التكاليف وضعف الطلب واحتمال رفع الفائدة في 17 ديسمبر."
  },
  "h": [
   {
@@ -321,6 +321,11 @@
   },
   {
    "d": "2026-12-14",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-15",
    "lo": 26000,
    "hi": 35500
   }
