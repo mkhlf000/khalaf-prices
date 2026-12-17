@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -47,60 +47,67 @@
  },
  "comps": [
   {
-   "en": "7th Zone, next to the courthouse, 145 m²",
-   "ar": "الحي السابع، بجوار المحكمة، 145 م²",
-   "m2": 145,
-   "p": 3800000
+   "en": "7th Zone, 100 m²",
+   "ar": "الحي السابع، 100 م²",
+   "m2": 100,
+   "p": 2750000
   },
   {
-   "en": "7th Zone, Al Ghawas St., near International Garden, 150 m²",
-   "ar": "الحي السابع، شارع الغواص قرب الحديقة الدولية، 150 م²",
-   "m2": 150,
-   "p": 3750000
-  },
-  {
-   "en": "7th Zone, 160 m²",
-   "ar": "الحي السابع، 160 م²",
+   "en": "7th Zone, Al Ghawas St., 160 m²",
+   "ar": "الحي السابع، شارع الغواص، 160 م²",
    "m2": 160,
    "p": 4000000
   },
   {
-   "en": "7th Zone, facing the monorail, with roof terrace, 160 m²",
-   "ar": "الحي السابع، أمام المونوريل، برووف، 160 م²",
-   "m2": 160,
-   "p": 4500000
+   "en": "7th Zone, near Al Tayaran St., 170 m²",
+   "ar": "الحي السابع، قرب شارع الطيران، 170 م²",
+   "m2": 170,
+   "p": 5000000
   },
   {
-   "en": "6th Zone, Abdullah Ibn Taher St., 168 m²",
-   "ar": "الحي السادس، شارع عبد الله بن طاهر، 168 م²",
-   "m2": 168,
-   "p": 5100000
+   "en": "7th Zone, near International Garden, ultra super-lux finish, 180 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، تشطيب ألترا سوبر لوكس، 180 م²",
+   "m2": 180,
+   "p": 6250000
   },
   {
-   "en": "7th Zone, Ibrahim Ibn El Mahdi St., International Garden view, 190 m²",
-   "ar": "الحي السابع، شارع إبراهيم بن المهدي، بإطلالة على الحديقة الدولية، 190 م²",
-   "m2": 190,
-   "p": 5500000
+   "en": "7th Zone, super-lux finish, sold by owner, 205 m²",
+   "ar": "الحي السابع، تشطيب سوبر لوكس، من المالك، 205 م²",
+   "m2": 205,
+   "p": 6000000
   },
   {
-   "en": "7th Zone, end of Abbas El Akkad St., behind International Garden, 185 m²",
-   "ar": "الحي السابع، نهاية شارع عباس العقاد خلف الحديقة الدولية، 185 م²",
-   "m2": 185,
-   "p": 5700000
+   "en": "7th Zone, 212 m²",
+   "ar": "الحي السابع، 212 م²",
+   "m2": 212,
+   "p": 4600000
   },
   {
-   "en": "7th Zone, Omar Lotfy St., facing International Garden, 220 m²",
-   "ar": "الحي السابع، شارع عمر لطفي أمام الحديقة الدولية، 220 م²",
+   "en": "7th Zone, Omar Lotfy St. near International Garden, 220 m²",
+   "ar": "الحي السابع، شارع عمر لطفي قرب الحديقة الدولية، 220 م²",
    "m2": 220,
    "p": 7250000
+  },
+  {
+   "en": "7th Zone, Zakir Hussein St., 230 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين، 230 م²",
+   "m2": 230,
+   "p": 5500000
   }
  ],
  "news": [
   {
-   "en": "The central bank meets on 17 December, its first meeting since the IMF programme ended; rates stand at 20% deposit and 21% lending, and analysts are split between a hold and a 1-point hike.",
-   "ar": "يجتمع البنك المركزي في 17 ديسمبر في أول اجتماع بعد انتهاء برنامج صندوق النقد الدولي، والفائدة حاليًا 20% للإيداع و21% للإقراض، وتنقسم توقعات المحللين بين التثبيت والرفع بنقطة مئوية.",
+   "en": "The central bank's policy committee decides on rates today; rates stand at 20% deposit and 21% lending. Goldman Sachs expects a 1-point hike, while local bankers are split between a hold and a hike.",
+   "ar": "تحسم لجنة السياسة النقدية بالبنك المركزي أسعار الفائدة اليوم، وهي عند 20% للإيداع و21% للإقراض. ويتوقع غولدمان ساكس رفعها بنقطة مئوية، بينما ينقسم مصرفيون محليون بين التثبيت والرفع.",
    "src": "Egy In",
-   "url": "https://www.egyin.com/article/166946/%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%86%D8%AA%D9%8A%D8%AC%D8%A9-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%87-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1-%D8%BA%D8%AF%D9%8B%D8%A7",
+   "url": "https://www.egyin.com/article/167084/%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%84%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9",
+   "d": "2026-12-16"
+  },
+  {
+   "en": "FRA data show mortgage finance from companies reached about EGP 14.3 billion in Q3 2026, up 96.2% year on year; Cairo took 75.8% of the total.",
+   "ar": "أظهرت بيانات الرقابة المالية أن التمويل العقاري الممنوح من الشركات بلغ نحو 14.3 مليار جنيه في الربع الثالث من 2026، بزيادة 96.2% سنويًا، واستحوذت القاهرة على 75.8% منه.",
+   "src": "Cairo Mubasher",
+   "url": "https://www.cairomubasher.com/273438",
    "d": "2026-12-16"
   },
   {
@@ -130,18 +137,11 @@
    "src": "Masrawy",
    "url": "https://www.masrawy.com/news/news_economy/details/2026/12/10/3091856/%D8%A7%D9%84%D8%AA%D8%B6%D8%AE%D9%85-%D9%81%D9%8A-%D9%85%D8%AF%D9%86-%D9%85%D8%B5%D8%B1-%D9%8A%D8%AA%D9%81%D8%A7%D9%82%D9%85-%D8%A5%D9%84%D9%89-14-3-%D8%AE%D9%84%D8%A7%D9%84-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
    "d": "2026-12-10"
-  },
-  {
-   "en": "The building materials trade division said the fuel increase should not directly raise cement production costs, but expects freight to rise about EGP 100 per ton; cement sells at EGP 4,000–4,200 per ton.",
-   "ar": "قالت شعبة مواد البناء إن زيادة الوقود لن ترفع تكلفة إنتاج الأسمنت مباشرة، لكنها تتوقع زيادة النقل بنحو 100 جنيه للطن، فيما يتراوح سعر الأسمنت بين 4,000 و4,200 جنيه للطن.",
-   "src": "Al Mal",
-   "url": "https://almalnews.com/2153100/%D8%B4%D8%B9%D8%A8%D8%A9-%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D9%84%D9%86/",
-   "d": "2026-12-10"
   }
  ],
  "outlook": {
-  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and current 7th Zone three-bedroom listings mostly ask EGP 3.75–7.25 million. Large developers are competing with near-zero down payments, plans of up to 16 years and deep cash discounts, while inflation reached 14.3% and fuel and freight costs rose. The main risks for a small developer are rising costs, competition from easy payment terms, and a possible rate hike on 17 December.",
-  "ar": "تستقر أسعار الطرح في مدينة نصر عند نحو 26,000 إلى 35,500 جنيه للمتر، وتتراوح أغلب إعلانات شقق الثلاث غرف في الحي السابع بين 3.75 و7.25 مليون جنيه. ويتنافس المطورون الكبار بمقدمات شبه معدومة وتقسيط حتى 16 عامًا وخصومات نقدية كبيرة، في حين بلغ التضخم 14.3% وارتفعت تكاليف الوقود والنقل. وأبرز المخاطر على المطور الصغير ارتفاع التكاليف ومنافسة التسهيلات في السداد واحتمال رفع الفائدة في 17 ديسمبر."
+  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and current 7th Zone listings mostly ask EGP 4–7.25 million for 160–230 m². Mortgage lending is growing fast, but large developers compete with long instalment plans while inflation is 14.3%. The main risks for a small developer are rising costs, easy-payment competition and today's possible rate hike.",
+  "ar": "تستقر أسعار الطرح في مدينة نصر عند نحو 26,000 إلى 35,500 جنيه للمتر، وتطلب أغلب إعلانات الحي السابع الحالية بين 4 و7.25 مليون جنيه لمساحات من 160 إلى 230 م². وينمو التمويل العقاري بسرعة، لكن المطورين الكبار ينافسون بأنظمة تقسيط طويلة في ظل تضخم بلغ 14.3%. وأبرز المخاطر على المطور الصغير ارتفاع التكاليف ومنافسة تسهيلات السداد واحتمال رفع الفائدة اليوم."
  },
  "h": [
   {
@@ -331,6 +331,11 @@
   },
   {
    "d": "2026-12-16",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-17",
    "lo": 26000,
    "hi": 35500
   }
