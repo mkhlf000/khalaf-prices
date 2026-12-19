@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -47,55 +47,75 @@
  },
  "comps": [
   {
-   "en": "7th Zone, 100 m²",
-   "ar": "الحي السابع، 100 م²",
-   "m2": 100,
-   "p": 2750000
-  },
-  {
-   "en": "7th Zone, registered, near International Garden, 137 m²",
-   "ar": "الحي السابع، مسجلة، قرب الحديقة الدولية، 137 م²",
-   "m2": 137,
-   "p": 4000000
-  },
-  {
-   "en": "7th Zone, residential or office use, 120 m²",
-   "ar": "الحي السابع، تصلح سكنًا أو مكتبًا، 120 م²",
-   "m2": 120,
-   "p": 5000000
-  },
-  {
-   "en": "7th Zone, super-lux, garden view near International Garden, 170 m²",
-   "ar": "الحي السابع، سوبر لوكس، تطل على حديقة قرب الحديقة الدولية، 170 م²",
-   "m2": 170,
+   "en": "7th Zone, priced for quick sale, 210 m²",
+   "ar": "الحي السابع، بسعر للبيع السريع، 210 م²",
+   "m2": 210,
    "p": 4500000
   },
   {
-   "en": "7th Zone, resale overlooking International Garden, 185 m²",
-   "ar": "الحي السابع، إعادة بيع تطل على الحديقة الدولية، 185 م²",
-   "m2": 185,
-   "p": 5700000
+   "en": "7th Zone, ultra super-lux, near International Garden, 200 m²",
+   "ar": "الحي السابع، ألترا سوبر لوكس، قرب الحديقة الدولية، 200 م²",
+   "m2": 200,
+   "p": 6000000
   },
   {
-   "en": "7th Zone, super-deluxe with land share and parking, 205 m²",
-   "ar": "الحي السابع، سوبر ديلوكس بحصة في الأرض وجراج، 205 م²",
+   "en": "7th Zone, super-lux, Abdullah El-Arabi St. off Al Tayaran St., 205 m²",
+   "ar": "الحي السابع، سوبر لوكس، شارع عبد الله العربي امتداد الطيران، 205 م²",
    "m2": 205,
-   "p": 6500000
+   "p": 6000000
   },
   {
-   "en": "7th Zone, near Al Tayaran St. and the monorail, 220 m²",
-   "ar": "الحي السابع، قرب شارع الطيران والمونوريل، 220 م²",
-   "m2": 220,
-   "p": 7000000
+   "en": "7th Zone, street parallel to International Garden, 260 m²",
+   "ar": "الحي السابع، شارع موازٍ للحديقة الدولية، 260 م²",
+   "m2": 260,
+   "p": 5000000
+  },
+  {
+   "en": "7th Zone, Al-Fadl Ibn Al-Rabie St., 235 m²",
+   "ar": "الحي السابع، شارع الفضل بن الربيع، 235 م²",
+   "m2": 235,
+   "p": 4500000
+  },
+  {
+   "en": "7th Zone, Zaker Hussein St., 208 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين، 208 م²",
+   "m2": 208,
+   "p": 4400000
+  },
+  {
+   "en": "7th Zone, 165 m²",
+   "ar": "الحي السابع، 165 م²",
+   "m2": 165,
+   "p": 3300000
+  },
+  {
+   "en": "7th Zone, with 113 m² private garden, 100 m²",
+   "ar": "الحي السابع، بحديقة خاصة 113 م²، 100 م²",
+   "m2": 100,
+   "p": 3100000
   }
  ],
  "news": [
   {
-   "en": "The pound ended Thursday's trading at 54.11 buy and 54.21 sell per dollar at the National Bank of Egypt, slightly firmer than earlier in the week.",
-   "ar": "أنهى الجنيه تعاملات الخميس عند 54.11 جنيه للشراء و54.21 جنيه للبيع للدولار في البنك الأهلي المصري، بتحسن طفيف عن مستويات بداية الأسبوع.",
+   "en": "With banks closed on Saturday, the last dollar rates stand at 54.08 buy and 54.22 sell at the central bank, and 54.11/54.21 at the National Bank of Egypt.",
+   "ar": "مع إغلاق البنوك يوم السبت، استقر آخر سعر للدولار عند 54.08 جنيه للشراء و54.22 جنيه للبيع في البنك المركزي، و54.11 و54.21 جنيه في البنك الأهلي.",
+   "src": "Ahl Masr News",
+   "url": "https://ahlmasrnews.com/news/economy/13511685/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-19-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
+   "d": "2026-12-19"
+  },
+  {
+   "en": "Cement averages about EGP 4,200 a ton to consumers and 3,820 ex-factory; ex-factory rebar is steady, with Ezz at EGP 40,850 a ton.",
+   "ar": "يبلغ متوسط سعر الأسمنت للمستهلك نحو 4,200 جنيه للطن و3,820 جنيهًا تسليم المصنع، فيما استقر حديد التسليح في المصانع وسجل حديد عز 40,850 جنيهًا للطن.",
    "src": "Youm7",
-   "url": "https://www.youm7.com/story/2026/12/18/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-18-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9/7659353",
-   "d": "2026-12-18"
+   "url": "https://www.youm7.com/story/2026/12/19/%D8%A8%D9%83%D9%85-%D8%A7%D9%84%D8%B7%D9%86-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D9%86%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-19-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/7659955",
+   "d": "2026-12-19"
+  },
+  {
+   "en": "At the TBL conference, Nawy's founder said the market grew 17% in H1 2026 on higher unit sales, and investment buying fell to 25–30% of sales.",
+   "ar": "في مؤتمر TBL، قال مؤسس «ناوي» إن السوق نما 17% في النصف الأول من 2026 بفضل زيادة عدد الوحدات المبيعة، وتراجعت حصة الشراء بغرض الاستثمار إلى 25–30% من المبيعات.",
+   "src": "Al Motawwer",
+   "url": "https://almotawwer.com/developers-and-builders/337925",
+   "d": "2026-12-17"
   },
   {
    "en": "The central bank held rates at its last 2026 meeting: 20% deposit, 21% lending and 20.5% main operation, after a 1-point hike in October.",
@@ -105,25 +125,11 @@
    "d": "2026-12-17"
   },
   {
-   "en": "The central bank expects December inflation to face pressure from fuel price rises; it targets 7% (±2 points) on average in Q4 2027.",
-   "ar": "يتوقع البنك المركزي ضغوطًا على تضخم ديسمبر بسبب زيادة أسعار الوقود، ويستهدف تضخمًا عند 7% (±2 نقطة مئوية) في المتوسط خلال الربع الرابع من 2027.",
-   "src": "Febanks",
-   "url": "https://febanks.com/1358938/",
-   "d": "2026-12-17"
-  },
-  {
-   "en": "The head of the New Cairo developers' association said the rate hold helps developers plan and price projects, and he expects cuts in 2027.",
-   "ar": "قال رئيس جمعية مطوري القاهرة الجديدة إن تثبيت الفائدة يساعد المطورين على التخطيط وتسعير المشروعات، ويتوقع خفض الفائدة خلال 2027.",
-   "src": "Al Mal",
-   "url": "https://almalnews.com/2154712/%D8%B1%D8%A6%D9%8A%D8%B3-%C2%AB%D9%85%D8%B7%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%C2%BB-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9/",
-   "d": "2026-12-17"
-  },
-  {
-   "en": "FRA data show mortgage finance from companies reached about EGP 14.3 billion in Q3 2026, up 96.2% year on year; Cairo took 75.8% of the total.",
-   "ar": "أظهرت بيانات الرقابة المالية أن التمويل العقاري الممنوح من الشركات بلغ نحو 14.3 مليار جنيه في الربع الثالث من 2026، بزيادة 96.2% سنويًا، واستحوذت القاهرة على 75.8% منه.",
-   "src": "Cairo Mubasher",
-   "url": "https://www.cairomubasher.com/273438",
-   "d": "2026-12-16"
+   "en": "Developers' 2027 forecasts range from flat prices (JLL) to 10–20% rises; some expect increases driven by costs rather than demand.",
+   "ar": "تتراوح توقعات المطورين لعام 2027 بين استقرار الأسعار (وفق JLL) وارتفاعها بين 10 و20%، ويرى بعضهم أن الزيادات ستكون مدفوعة بالتكاليف لا بالطلب.",
+   "src": "Al Borsa",
+   "url": "https://alborsaanews.com/2026/12/14/2013419",
+   "d": "2026-12-15"
   },
   {
    "en": "Diesel rose from EGP 20.50 to 22.50 a litre (about 9.8%), raising costs of equipment, concrete work and hauling steel, cement and brick.",
@@ -134,8 +140,8 @@
   }
  ],
  "outlook": {
-  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and 7th Zone listings ask EGP 4–7 million for 137–220 m². The central bank held rates at 20%/21%, but inflation is 14.3% and December faces fuel-price pressure. The main risks for a small developer are higher diesel and building costs, expensive borrowing and long instalment plans from large developers.",
-  "ar": "تستقر أسعار الطرح في مدينة نصر عند نحو 26,000 إلى 35,500 جنيه للمتر، وتطلب إعلانات الحي السابع بين 4 و7 ملايين جنيه لمساحات من 137 إلى 220 م². وثبّت البنك المركزي الفائدة عند 20% و21%، لكن التضخم بلغ 14.3% ويواجه ديسمبر ضغوط أسعار الوقود. وأبرز المخاطر على المطور الصغير ارتفاع السولار وتكاليف البناء وغلاء الاقتراض وأنظمة التقسيط الطويلة لدى المطورين الكبار."
+  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and 7th Zone listings ask EGP 3.3–6 million for 165–260 m². Sales are growing on volume rather than price, with more buyers purchasing to live in. Main risks for a small developer: costlier diesel and materials, high borrowing costs, and cost-driven price rises meeting buyers who need long payment plans.",
+  "ar": "تستقر أسعار الطرح في مدينة نصر عند نحو 26,000 إلى 35,500 جنيه للمتر، وتطلب إعلانات الحي السابع بين 3.3 و6 ملايين جنيه لمساحات من 165 إلى 260 م². وينمو السوق بزيادة عدد الوحدات المبيعة لا بارتفاع الأسعار، مع إقبال أكبر على الشراء بغرض السكن. وأبرز المخاطر على المطور الصغير ارتفاع السولار ومواد البناء وغلاء الاقتراض، وزيادات سعرية تدفعها التكاليف أمام مشترين يحتاجون إلى تقسيط طويل."
  },
  "h": [
   {
@@ -335,6 +341,11 @@
   },
   {
    "d": "2026-12-18",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-19",
    "lo": 26000,
    "hi": 35500
   }
