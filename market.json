@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -71,22 +71,22 @@
    "p": 6250000
   },
   {
-   "en": "7th Zone, super-lux, on a main street, 200 m²",
-   "ar": "الحي السابع، سوبر لوكس، على شارع رئيسي، 200 م²",
-   "m2": 200,
-   "p": 4450000
-  },
-  {
-   "en": "7th Zone, fully finished, 160 m²",
-   "ar": "الحي السابع، تشطيب كامل، 160 م²",
-   "m2": 160,
-   "p": 4900000
+   "en": "7th Zone, Zaker Hussein main St., 180 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين الرئيسي، 180 م²",
+   "m2": 180,
+   "p": 4400000
   },
   {
    "en": "7th Zone, 150 m²",
    "ar": "الحي السابع، 150 م²",
    "m2": 150,
    "p": 4000000
+  },
+  {
+   "en": "7th Zone, Ibrahim Abu El Naga St., super-lux, 110 m²",
+   "ar": "الحي السابع، شارع إبراهيم أبو النجا، سوبر لوكس، 110 م²",
+   "m2": 110,
+   "p": 3600000
   },
   {
    "en": "7th Zone, 100 m²",
@@ -97,8 +97,22 @@
  ],
  "news": [
   {
-   "en": "The developers association head said higher fuel costs feed into cement, brick and steel; most firms will absorb them for now, with price effects expected from H2 2027.",
-   "ar": "قال رئيس جمعية المطورين العقاريين إن زيادة أسعار الوقود ترفع تكلفة الأسمنت والطوب والحديد، وإن معظم الشركات ستتحملها حاليًا على أن يظهر أثرها في الأسعار بدءًا من النصف الثاني من 2027.",
+   "en": "Developers at a Cairo conference said instalment plans of 10–12 years strain their finances; one put the funding gap at 25–30% of project cost and called for alternative finance.",
+   "ar": "قال مطورون في مؤتمر عقاري إن التقسيط على 10 إلى 12 سنة يضغط على تمويل الشركات، وقدّر أحدهم فجوة التمويل بما بين 25% و30% من تكلفة المشروع.",
+   "src": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/20/egypts-real-estate-developers-eye-alternative-financing-partnerships-and-asset-management-in-2027/",
+   "d": "2026-12-20"
+  },
+  {
+   "en": "Six large developers are running year-end offers: down payments from zero, instalments of up to 16 years and cash discounts of up to 50% on selected projects.",
+   "ar": "يقدّم ستة من كبار المطورين عروض نهاية العام: مقدم يبدأ من صفر، وتقسيط يصل إلى 16 عامًا، وخصومات نقدية تصل إلى 50% على مشروعات مختارة.",
+   "src": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/2026/12/20/egypts-leading-developers-offer-zero-down-payment-deals-discounts-of-up-to-50/",
+   "d": "2026-12-20"
+  },
+  {
+   "en": "The developers association head said sales are slowing as buyers lose purchasing power; most firms will absorb higher fuel costs for now, with prices reflecting them from H2 2027.",
+   "ar": "قال رئيس جمعية المطورين العقاريين إن المبيعات تتباطأ مع تراجع القدرة الشرائية، وإن معظم الشركات ستتحمل زيادة الوقود حاليًا على أن تظهر في الأسعار من النصف الثاني من 2027.",
    "src": "Al Wafd",
    "url": "https://www.alwafd.news/6029190",
    "d": "2026-12-19"
@@ -111,37 +125,23 @@
    "d": "2026-12-19"
   },
   {
-   "en": "A Keller Williams report puts contracted sales at about EGP 1.34 trillion in 9M 2026; East Cairo took 37.1% of the market and the North Coast 32.6%.",
-   "ar": "قدّر تقرير لكيلر ويليامز المبيعات التعاقدية بنحو 1.34 تريليون جنيه في أول تسعة أشهر من 2026، استحوذ شرق القاهرة على 37.1% منها والساحل الشمالي على 32.6%.",
-   "src": "Youlyou",
-   "url": "https://www.youlyou.com/122572",
-   "d": "2026-12-19"
-  },
-  {
-   "en": "The central bank held rates at its last 2026 meeting: 20% deposit, 21% lending and 20.5% main operation, after a 1-point hike in October.",
-   "ar": "ثبّت البنك المركزي أسعار الفائدة في آخر اجتماعاته لعام 2026 عند 20% للإيداع و21% للإقراض و20.5% للعملية الرئيسية، بعد رفعها نقطة مئوية في أكتوبر.",
-   "src": "Febanks",
-   "url": "https://febanks.com/1358938/",
+   "en": "The central bank held rates on 17 December at 20% deposit and 21% lending. Urban inflation was 14.3% in November, and the bank expects it to ease from Q1 2027.",
+   "ar": "ثبّت البنك المركزي أسعار الفائدة في 17 ديسمبر عند 20% للإيداع و21% للإقراض. وبلغ تضخم الحضر 14.3% في نوفمبر، ويتوقع البنك تراجعه بدءًا من الربع الأول من 2027.",
+   "src": "The Rio Times",
+   "url": "https://www.riotimesonline.com/egypt-interest-rate-decision-december-2026/",
    "d": "2026-12-17"
   },
   {
-   "en": "Diesel rose from EGP 20.50 to 22.50 a litre (about 9.8%), raising costs of equipment, concrete work and hauling steel, cement and brick.",
-   "ar": "ارتفع سعر السولار من 20.50 إلى 22.50 جنيه للتر (نحو 9.8%)، ما يرفع تكلفة المعدات وأعمال الخرسانة ونقل الحديد والأسمنت والطوب.",
-   "src": "Erem Business",
-   "url": "https://www.erembusiness.com/realestate/rhjnh2t",
-   "d": "2026-12-13"
-  },
-  {
-   "en": "Urban inflation rose to 14.3% in November from 12.7% in October, driven by a weaker pound, costlier imports and food prices.",
-   "ar": "ارتفع التضخم السنوي في الحضر إلى 14.3% في نوفمبر مقابل 12.7% في أكتوبر، بفعل تراجع الجنيه وارتفاع تكلفة الواردات وأسعار الغذاء.",
-   "src": "Enterprise",
-   "url": "https://enterpriseam.com/egypt/2026/12/13/inflation-roars-back-to-14-3-in-november-before-fuel-hikes-even-hit/",
-   "d": "2026-12-13"
+   "en": "Mortgage lending by finance companies rose 96.2% year on year to about EGP 14.3 billion in Q3 2026, but about 64% was purchased property portfolios; new clients numbered 3,722.",
+   "ar": "ارتفع تمويل شركات التمويل العقاري 96.2% على أساس سنوي إلى نحو 14.3 مليار جنيه في الربع الثالث من 2026، نحو 64% منه محافظ عقارية مشتراة، وبلغ عدد العملاء الجدد 3,722.",
+   "src": "Cairo Mubasher",
+   "url": "https://www.cairomubasher.com/273438",
+   "d": "2026-12-16"
   }
  ],
  "outlook": {
-  "en": "Nasr City asking prices hold at about EGP 26,000–35,500 per m², and 7th Zone listings ask EGP 2.75–8 million for 100–220 m². Sales keep growing nationally, but inflation is back at 14.3% and fuel rises are lifting cement, brick and steel costs. Main risks for a small developer: squeezed margins while buyers resist price rises, high borrowing costs, and a still-unfinished developers law.",
-  "ar": "تستقر أسعار الطرح في مدينة نصر عند نحو 26,000 إلى 35,500 جنيه للمتر، وتطلب إعلانات الحي السابع بين 2.75 و8 ملايين جنيه لمساحات من 100 إلى 220 م². وتواصل المبيعات نموها على مستوى السوق، لكن التضخم عاد إلى 14.3% وزيادات الوقود ترفع تكلفة الأسمنت والطوب والحديد. وأبرز المخاطر على المطور الصغير تآكل الهوامش مع مقاومة المشترين لرفع الأسعار، وغلاء الاقتراض، وعدم اكتمال قانون المطورين بعد."
+  "en": "7th Zone listings ask EGP 2.75–8 million for 100–220 m². Sales are slowing as purchasing power falls, and large developers are competing with zero down payments, long instalments and discounts. Main risks for a small developer: higher fuel and material costs that are hard to pass on, lending rates at 21%, inflation at 14.3%, and a developers law still under review.",
+  "ar": "تطلب إعلانات الحي السابع بين 2.75 و8 ملايين جنيه لمساحات من 100 إلى 220 م². وتتباطأ المبيعات مع تراجع القدرة الشرائية، بينما يتنافس كبار المطورين بمقدم يبدأ من صفر وتقسيط طويل وخصومات. وأبرز المخاطر على المطور الصغير ارتفاع تكلفة الوقود والمواد مع صعوبة تحميلها على المشتري، وفائدة إقراض عند 21%، وتضخم عند 14.3%، وقانون للمطورين لا يزال قيد المراجعة."
  },
  "h": [
   {
@@ -351,6 +351,11 @@
   },
   {
    "d": "2026-12-20",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-21",
    "lo": 26000,
    "hi": 35500
   }
