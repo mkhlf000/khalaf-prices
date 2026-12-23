@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -59,10 +59,10 @@
    "p": 8000000
   },
   {
-   "en": "7th Zone, facing International Garden, 220 m²",
-   "ar": "الحي السابع، أمام الحديقة الدولية، 220 م²",
-   "m2": 220,
-   "p": 7250000
+   "en": "7th Zone, Al Fadl Ibn Al Rabie St., 230 m²",
+   "ar": "الحي السابع، شارع الفضل بن الربيع، 230 م²",
+   "m2": 230,
+   "p": 4500000
   },
   {
    "en": "7th Zone, near International Garden, 180 m²",
@@ -71,16 +71,16 @@
    "p": 6250000
   },
   {
-   "en": "7th Zone, Zaker Hussein main St., 180 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين الرئيسي، 180 م²",
-   "m2": 180,
-   "p": 4400000
+   "en": "7th Zone, Dawoud Barakat St., 175 m²",
+   "ar": "الحي السابع، شارع داود بركات، 175 م²",
+   "m2": 175,
+   "p": 6000000
   },
   {
-   "en": "7th Zone, 150 m²",
-   "ar": "الحي السابع، 150 م²",
-   "m2": 150,
-   "p": 4000000
+   "en": "7th Zone, Dr. Abdallah El Araby St., 125 m²",
+   "ar": "الحي السابع، شارع د. عبد الله العربي، 125 م²",
+   "m2": 125,
+   "p": 3600000
   },
   {
    "en": "7th Zone, Ibrahim Abu El Naga St., super-lux, 110 m²",
@@ -89,13 +89,27 @@
    "p": 3600000
   },
   {
-   "en": "7th Zone, 100 m²",
-   "ar": "الحي السابع، 100 م²",
+   "en": "7th Zone, Taha El Dinary St., 100 m²",
+   "ar": "الحي السابع، شارع طه الديناري، 100 م²",
    "m2": 100,
    "p": 2750000
   }
  ],
  "news": [
+  {
+   "en": "Analysts say developers face growing cash pressure from higher building costs and slow customer collections, and suggest land partnerships, bulk buying and long-term supply contracts.",
+   "ar": "يرى خبراء أن شركات التطوير تواجه ضغوطًا متزايدة على السيولة بسبب ارتفاع تكاليف البناء وبطء تحصيل الأقساط، ويقترحون الشراكة في الأراضي والشراء المجمّع وعقود التوريد طويلة الأجل.",
+   "src": "Egyin",
+   "url": "https://www.egyin.com/article/168388/%C2%AB%D8%A7%D9%84%D8%AD%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9%C2%BB-%D8%A3%D8%B2%D9%85%D8%A9-%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA",
+   "d": "2026-12-22"
+  },
+  {
+   "en": "A developer's chairman said his firm may start selling at 80–90% construction and hold part of its units back until prices are clearer, and signs early contracts for imported materials.",
+   "ar": "قال رئيس إحدى شركات التطوير إن شركته قد تبدأ البيع عند اكتمال 80% إلى 90% من الإنشاء وتحتفظ بجزء من الوحدات لحين وضوح اتجاه الأسعار، وتتعاقد مبكرًا على الخامات المستوردة.",
+   "src": "Youlyou",
+   "url": "https://www.youlyou.com/126083",
+   "d": "2026-12-22"
+  },
   {
    "en": "Developers now offer 2% down payments, 14–16-year instalments and cash discounts of up to 64%; one executive put bank borrowing costs at 22–25%, and JLL said resale activity is slowing.",
    "ar": "يعرض المطورون مقدمًا يبدأ من 2% وتقسيطًا يمتد إلى 14 و16 عامًا وخصومات نقدية تصل إلى 64%، وقدّر أحد التنفيذيين تكلفة الاقتراض المصرفي بين 22% و25%، فيما أشارت JLL إلى تباطؤ حركة إعادة البيع.",
@@ -111,24 +125,10 @@
    "d": "2026-12-20"
   },
   {
-   "en": "Six large developers are running year-end offers: down payments from zero, instalments of up to 16 years and cash discounts of up to 50% on selected projects.",
-   "ar": "يقدّم ستة من كبار المطورين عروض نهاية العام: مقدم يبدأ من صفر، وتقسيط يصل إلى 16 عامًا، وخصومات نقدية تصل إلى 50% على مشروعات مختارة.",
-   "src": "Daily News Egypt",
-   "url": "https://dailynewsegypt.com/2026/12/20/egypts-leading-developers-offer-zero-down-payment-deals-discounts-of-up-to-50/",
-   "d": "2026-12-20"
-  },
-  {
    "en": "The developers association head said sales are slowing as buyers lose purchasing power; most firms will absorb higher fuel costs for now, with prices reflecting them from H2 2027.",
    "ar": "قال رئيس جمعية المطورين العقاريين إن المبيعات تتباطأ مع تراجع القدرة الشرائية، وإن معظم الشركات ستتحمل زيادة الوقود حاليًا على أن تظهر في الأسعار من النصف الثاني من 2027.",
    "src": "Al Wafd",
    "url": "https://www.alwafd.news/6029190",
-   "d": "2026-12-19"
-  },
-  {
-   "en": "The cabinet said the draft real-estate developers union law, covering developer contracts and obligations, needs more review and will go back to developers before parliament.",
-   "ar": "أعلن مجلس الوزراء أن مشروع قانون اتحاد المطورين العقاريين، المنظم لتعاقدات المطورين والتزاماتهم، يحتاج إلى مزيد من المراجعة وسيُعرض على الشركات قبل إحالته إلى البرلمان.",
-   "src": "Sada El Balad",
-   "url": "https://www.elbalad.news/7223607",
    "d": "2026-12-19"
   },
   {
@@ -140,8 +140,8 @@
   }
  ],
  "outlook": {
-  "en": "Sales are slowing as buyers' purchasing power weakens, and developers are competing with down payments from 2%, instalments of 14–16 years and large cash discounts, while resale activity is also slowing. Main risks for a small developer: building costs rising after the fuel increase (diesel up about 9.8%) that are hard to pass on to buyers, bank borrowing costs of 22–25%, and urban inflation at 14.3%.",
-  "ar": "تتباطأ المبيعات مع تراجع القدرة الشرائية، ويتنافس المطورون بمقدم يبدأ من 2% وتقسيط يمتد إلى 14 و16 عامًا وخصومات نقدية كبيرة، كما تتباطأ حركة إعادة البيع. وأبرز المخاطر على المطور الصغير ارتفاع تكلفة البناء بعد زيادة أسعار الوقود (السولار بنحو 9.8%) مع صعوبة تحميلها على المشتري، وتكلفة اقتراض مصرفي بين 22% و25%، وتضخم حضري عند 14.3%."
+  "en": "Sales are slowing as purchasing power weakens, and large developers compete with very low down payments, instalments of up to 16 years and big cash discounts, while resale activity also slows. Main risks for a small developer: rising building costs after the fuel increase that are hard to pass on, tight cash flow from slow collections, bank borrowing costs of 22–25%, and urban inflation of 14.3%.",
+  "ar": "تتباطأ المبيعات مع تراجع القدرة الشرائية، ويتنافس كبار المطورين بمقدمات منخفضة جدًا وتقسيط يصل إلى 16 عامًا وخصومات نقدية كبيرة، كما تتباطأ حركة إعادة البيع. وأبرز المخاطر على المطور الصغير ارتفاع تكلفة البناء بعد زيادة الوقود مع صعوبة تحميلها على المشتري، وضغط السيولة بسبب بطء التحصيل، وتكلفة اقتراض مصرفي بين 22% و25%، وتضخم حضري عند 14.3%."
  },
  "h": [
   {
@@ -361,6 +361,11 @@
   },
   {
    "d": "2026-12-22",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-23",
    "lo": 26000,
    "hi": 35500
   }
