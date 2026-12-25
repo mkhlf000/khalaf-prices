@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -97,6 +97,20 @@
  ],
  "news": [
   {
+   "en": "A former developers' chamber official estimated about 500,000 housing units are delayed in Egypt, with default rates of 50–60% at some developers, citing over-expansion and rising building costs.",
+   "ar": "قدّر المدير التنفيذي السابق لغرفة صناعة التطوير العقاري الوحدات السكنية المتأخرة في مصر بنحو 500 ألف وحدة، مع نسب تعثر تتراوح بين 50% و60% لدى بعض المطورين، بسبب التوسع المفرط وارتفاع تكاليف البناء.",
+   "src": "Egyin",
+   "url": "https://www.egyin.com/article/168792/500-%D8%A3%D9%84%D9%81-%D9%88%D8%AD%D8%AF%D8%A9-%D9%85%D8%AA%D8%A3%D8%AE%D8%B1%D8%A9-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%8A%D9%83%D8%B4%D9%81-%D8%AD%D8%AC%D9%85",
+   "d": "2026-12-25"
+  },
+  {
+   "en": "The building-materials division head said steel and cement have not risen since the fuel increase; the main effect is on transport, and enforcing truck load limits could add costs.",
+   "ar": "قال رئيس شعبة مواد البناء إن أسعار الحديد والأسمنت لم ترتفع منذ زيادة أسعار الوقود، وإن الأثر الأكبر يقع على تكلفة النقل، وإن تطبيق قيود الحمولة على الشاحنات قد يرفع التكاليف.",
+   "src": "Property Plus",
+   "url": "https://propertypluseg.com/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B2%D9%8A%D9%86%D9%8A-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF-%D9%88%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D9%86%D8%AA-%D9%85%D8%B3%D8%AA/",
+   "d": "2026-12-23"
+  },
+  {
    "en": "A developer CEO said bank rates near 23% squeeze margins, unfinished flats are the market's main problem, and buyers who wanted 100–120 m² now look at about 70 m².",
    "ar": "قال الرئيس التنفيذي لإحدى شركات التطوير إن فائدة البنوك القريبة من 23% تضغط على هوامش الربح، وإن الشقق غير المشطبة أكبر مشكلات السوق، وإن المشترين انتقلوا من طلب 100 إلى 120 م² إلى نحو 70 م².",
    "src": "Masrawy",
@@ -123,25 +137,11 @@
    "src": "Al Borsa",
    "url": "https://alborsaanews.com/2026/12/21/2015131",
    "d": "2026-12-21"
-  },
-  {
-   "en": "Developers at a Cairo conference said instalment plans of 10–12 years strain their finances; one put the funding gap at 25–30% of project cost and called for alternative finance.",
-   "ar": "قال مطورون في مؤتمر عقاري إن التقسيط على 10 إلى 12 سنة يضغط على تمويل الشركات، وقدّر أحدهم فجوة التمويل بما بين 25% و30% من تكلفة المشروع.",
-   "src": "Daily News Egypt",
-   "url": "https://dailynewsegypt.com/2026/12/20/egypts-real-estate-developers-eye-alternative-financing-partnerships-and-asset-management-in-2027/",
-   "d": "2026-12-20"
-  },
-  {
-   "en": "The central bank held rates on 17 December at 20% deposit and 21% lending. Urban inflation was 14.3% in November, and the bank expects it to ease from Q1 2027.",
-   "ar": "ثبّت البنك المركزي أسعار الفائدة في 17 ديسمبر عند 20% للإيداع و21% للإقراض. وبلغ تضخم الحضر 14.3% في نوفمبر، ويتوقع البنك تراجعه بدءًا من الربع الأول من 2027.",
-   "src": "The Rio Times",
-   "url": "https://www.riotimesonline.com/egypt-interest-rate-decision-december-2026/",
-   "d": "2026-12-17"
   }
  ],
  "outlook": {
-  "en": "Sales are slowing as purchasing power weakens; large developers compete on very low down payments, long instalments and cash discounts, and buyers are moving to smaller units. Main risks for a small developer: building costs rising after the fuel increase and hard to pass on, tight cash flow from slow collections, bank borrowing costs of 22–25%, and urban inflation of 14.3%.",
-  "ar": "تتباطأ المبيعات مع تراجع القدرة الشرائية، ويتنافس كبار المطورين بمقدمات منخفضة جدًا وتقسيط طويل وخصومات نقدية، ويتجه المشترون إلى مساحات أصغر. وأبرز المخاطر على المطور الصغير ارتفاع تكلفة البناء بعد زيادة الوقود مع صعوبة تحميلها على المشتري، وضغط السيولة بسبب بطء التحصيل، وتكلفة اقتراض مصرفي بين 22% و25%، وتضخم حضري عند 14.3%."
+  "en": "Price growth has slowed sharply: primary-market prices rose only about 3% in 2026 as purchasing power weakened, and about 500,000 units are reported delayed nationwide. Main risks for a small developer: building and transport costs that are hard to pass on, tight cash flow and delivery delays, a central-bank lending rate of 21%, and urban inflation of 14.3%.",
+  "ar": "تباطأ نمو الأسعار بشدة، إذ لم ترتفع أسعار السوق الأولية إلا بنحو 3% في 2026 مع تراجع القدرة الشرائية، وتشير التقديرات إلى تأخر نحو 500 ألف وحدة على مستوى الجمهورية. وأبرز المخاطر على المطور الصغير ارتفاع تكاليف البناء والنقل مع صعوبة تحميلها على المشتري، وضغط السيولة وتأخر التسليم، وسعر الإقراض لدى البنك المركزي عند 21%، والتضخم الحضري عند 14.3%."
  },
  "h": [
   {
@@ -371,6 +371,11 @@
   },
   {
    "d": "2026-12-24",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-25",
    "lo": 26000,
    "hi": 35500
   }
