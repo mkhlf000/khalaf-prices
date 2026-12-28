@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -47,10 +47,16 @@
  },
  "comps": [
   {
-   "en": "7th Zone, International Garden area, 160 m²",
-   "ar": "الحي السابع، منطقة الحديقة الدولية، 160 م²",
-   "m2": 160,
-   "p": 5800000
+   "en": "7th Zone, Nasr City, 320 m²",
+   "ar": "الحي السابع، مدينة نصر، 320 م²",
+   "m2": 320,
+   "p": 8000000
+  },
+  {
+   "en": "7th Zone, International Garden area, 270 m²",
+   "ar": "الحي السابع، منطقة الحديقة الدولية، 270 م²",
+   "m2": 270,
+   "p": 9000000
   },
   {
    "en": "7th Zone, International Garden area, 220 m²",
@@ -65,56 +71,50 @@
    "p": 8000000
   },
   {
-   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 230 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 230 م²",
-   "m2": 230,
-   "p": 5500000
+   "en": "7th Zone, Nasr City, 205 m²",
+   "ar": "الحي السابع، مدينة نصر، 205 م²",
+   "m2": 205,
+   "p": 6000000
   },
   {
-   "en": "7th Zone, International Garden area, 320 m²",
-   "ar": "الحي السابع، منطقة الحديقة الدولية، 320 م²",
-   "m2": 320,
-   "p": 8500000
+   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 180 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 180 م²",
+   "m2": 180,
+   "p": 4400000
   },
   {
-   "en": "7th Zone, Nasr City, 212 m²",
-   "ar": "الحي السابع، مدينة نصر، 212 م²",
-   "m2": 212,
-   "p": 4600000
+   "en": "7th Zone, Nasr City, 160 m²",
+   "ar": "الحي السابع، مدينة نصر، 160 م²",
+   "m2": 160,
+   "p": 3100000
   },
   {
-   "en": "7th Zone, Nasr City, 170 m²",
-   "ar": "الحي السابع، مدينة نصر، 170 م²",
-   "m2": 170,
-   "p": 5000000
-  },
-  {
-   "en": "7th Zone, Nasr City, 100 m²",
-   "ar": "الحي السابع، مدينة نصر، 100 م²",
-   "m2": 100,
-   "p": 2750000
+   "en": "7th Zone, Ibrahim Abu El Naga St., 110 m²",
+   "ar": "الحي السابع، شارع إبراهيم أبو النجا، 110 م²",
+   "m2": 110,
+   "p": 3600000
   }
  ],
  "news": [
+  {
+   "en": "The pound was steady against the dollar, with the central bank quoting EGP 53.82 buy and 53.96 sell.",
+   "ar": "استقر الجنيه أمام الدولار، إذ سجل سعر الصرف لدى البنك المركزي 53.82 جنيه للشراء و53.96 جنيه للبيع.",
+   "src": "Ahl Masr News",
+   "url": "https://ahlmasrnews.com/news/economy/13513346/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026",
+   "d": "2026-12-28"
+  },
+  {
+   "en": "A developer sales head said buyers are now mostly end users who weigh location, quality, delivery and payment terms, while investors hold back until a new draft law is clear.",
+   "ar": "قال رئيس القطاع التجاري بإحدى شركات التطوير إن المشترين حاليًا من الساعين للسكن أساسًا ويركزون على الموقع والجودة والتسليم وخطة السداد، بينما يتريث المستثمرون حتى يتضح مشروع القانون الجديد.",
+   "src": "Al Nahar",
+   "url": "https://www.alnahar.news/85507",
+   "d": "2026-12-27"
+  },
   {
    "en": "A development consultant said sales rose only 3–4% in the first nine months of 2026 and expects no price fall in 2027, as land, materials, fuel and finance costs keep rising.",
    "ar": "قال استشاري تطوير عقاري إن المبيعات زادت بنسبة 3% إلى 4% فقط في الأشهر التسعة الأولى من 2026، ولا يتوقع تراجع الأسعار في 2027 لاستمرار ارتفاع تكاليف الأرض والمواد والوقود والتمويل.",
    "src": "Al Eqaria",
    "url": "https://www.aleqaria.com.eg/post/details/363479/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-11351",
-   "d": "2026-12-26"
-  },
-  {
-   "en": "A developer executive said demand now comes mainly from end users, while investors are waiting for a new draft real-estate law before buying.",
-   "ar": "قال مسؤول بإحدى شركات التطوير إن الطلب يأتي حاليًا من المشترين بغرض السكن أساسًا، بينما يترقب المستثمرون مشروع قانون عقاري جديد قبل الشراء.",
-   "src": "Arqam",
-   "url": "https://arqam.news/619377/",
-   "d": "2026-12-26"
-  },
-  {
-   "en": "Authorities set aside 54.4 feddans in New Capital Gardens for a new 'Housing for All Egyptians' project to be built with private developers.",
-   "ar": "خصصت الجهات المعنية 54.4 فدان في مدينة حدائق العاصمة لمشروع جديد ضمن مبادرة «سكن لكل المصريين» يُنفَّذ بالشراكة مع المطورين من القطاع الخاص.",
-   "src": "Cairo Mubasher",
-   "url": "https://www.cairomubasher.com/287579",
    "d": "2026-12-26"
   },
   {
@@ -125,23 +125,23 @@
    "d": "2026-12-25"
   },
   {
-   "en": "The pound was stable against the dollar, with the central bank quoting about EGP 53.85 buy and 53.99 sell.",
-   "ar": "استقر الجنيه أمام الدولار، إذ سجل سعر الصرف لدى البنك المركزي نحو 53.85 جنيه للشراء و53.99 جنيه للبيع.",
-   "src": "Al Khaleej",
-   "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-24-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%83%D9%85-%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87",
-   "d": "2026-12-24"
-  },
-  {
    "en": "A developer CEO said bank rates near 23% squeeze margins, unfinished flats are the market's main problem, and buyers who wanted 100–120 m² now look at about 70 m².",
    "ar": "قال الرئيس التنفيذي لإحدى شركات التطوير إن فائدة البنوك القريبة من 23% تضغط على هوامش الربح، وإن الشقق غير المشطبة أكبر مشكلات السوق، وإن المشترين انتقلوا من طلب 100 إلى 120 م² إلى نحو 70 م².",
    "src": "Masrawy",
    "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/23/3098303/%D9%85%D8%B7%D9%88%D8%B1-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D9%82%D9%82-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B4%D8%B7%D8%A8%D8%A9-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D9%8A%D8%A9-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A3%D8%B2%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A",
    "d": "2026-12-23"
+  },
+  {
+   "en": "The New Urban Communities Authority approved one-year green-building incentives for developers in new cities: fee cuts of 5–25%, up to 3 points off land-installment interest, and longer deadlines.",
+   "ar": "أقرت هيئة المجتمعات العمرانية الجديدة حوافز لمدة عام للمطورين في المدن الجديدة مقابل البناء الأخضر، تشمل خفض الرسوم بين 5% و25%، وخفض الفائدة حتى 3% ومد مهلة التنفيذ.",
+   "src": "Al Dawla 24",
+   "url": "https://aldawla24.com/2026/12/21/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%AA%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D9%85%D8%B7%D9%88%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D9%8A%D9%86-%D8%AD%D9%88%D8%A7%D9%81/",
+   "d": "2026-12-21"
   }
  ],
  "outlook": {
-  "en": "Nasr City asking prices are steady and building-material prices were unchanged today. Sales are growing slowly and demand is mostly from end users, while investors wait for a new real-estate law. Main risks: lending rate held at 21%, urban inflation of 14.3%, and rising fuel and finance costs.",
-  "ar": "تستقر أسعار الطلب في مدينة نصر، ولم تتغير أسعار مواد البناء اليوم. وتنمو المبيعات ببطء ويأتي الطلب أساسًا من المشترين بغرض السكن، بينما ينتظر المستثمرون قانونًا عقاريًا جديدًا. وأبرز المخاطر: سعر إقراض ثابت عند 21%، وتضخم حضري عند 14.3%، وارتفاع تكاليف الوقود والتمويل."
+  "en": "Nasr City asking prices are steady, and steel and cement prices were mostly unchanged today. Demand comes mainly from end users, while investors wait for a new draft real-estate law. Main risks for a small developer: a 21% central-bank lending rate, urban inflation of 14.3% in November with a higher December reading expected, and rising land, fuel and finance costs.",
+  "ar": "تستقر أسعار الطلب في مدينة نصر، ولم تتغير أسعار الحديد والأسمنت في معظمها اليوم. ويأتي الطلب أساسًا من المشترين بغرض السكن، بينما ينتظر المستثمرون مشروع قانون عقاري جديد. وأبرز المخاطر على المطور الصغير: سعر إقراض لدى البنك المركزي عند 21%، وتضخم حضري بلغ 14.3% في نوفمبر مع توقع ارتفاعه في ديسمبر، وزيادة تكاليف الأرض والوقود والتمويل."
  },
  "h": [
   {
@@ -386,6 +386,11 @@
   },
   {
    "d": "2026-12-27",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-28",
    "lo": 26000,
    "hi": 35500
   }
