@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -47,16 +47,22 @@
  },
  "comps": [
   {
-   "en": "7th Zone, Nasr City, 320 m²",
-   "ar": "الحي السابع، مدينة نصر، 320 م²",
+   "en": "7th Zone, International Garden area, 365 m²",
+   "ar": "الحي السابع، منطقة الحديقة الدولية، 365 م²",
+   "m2": 365,
+   "p": 15000000
+  },
+  {
+   "en": "7th Zone, main street, 320 m²",
+   "ar": "الحي السابع، شارع رئيسي، 320 م²",
    "m2": 320,
    "p": 8000000
   },
   {
-   "en": "7th Zone, International Garden area, 270 m²",
-   "ar": "الحي السابع، منطقة الحديقة الدولية، 270 م²",
-   "m2": 270,
-   "p": 9000000
+   "en": "7th Zone, off El Tayaran St., 220 m²",
+   "ar": "الحي السابع، متفرع من شارع الطيران، 220 م²",
+   "m2": 220,
+   "p": 7000000
   },
   {
    "en": "7th Zone, International Garden area, 220 m²",
@@ -65,37 +71,45 @@
    "p": 6500000
   },
   {
-   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 220 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 220 م²",
-   "m2": 220,
-   "p": 8000000
-  },
-  {
-   "en": "7th Zone, Nasr City, 205 m²",
-   "ar": "الحي السابع، مدينة نصر، 205 م²",
-   "m2": 205,
+   "en": "7th Zone, International Garden area, 180 m²",
+   "ar": "الحي السابع، منطقة الحديقة الدولية، 180 م²",
+   "m2": 180,
    "p": 6000000
   },
   {
-   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 180 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 180 م²",
-   "m2": 180,
-   "p": 4400000
-  },
-  {
-   "en": "7th Zone, Nasr City, 160 m²",
-   "ar": "الحي السابع، مدينة نصر، 160 م²",
+   "en": "7th Zone, International Garden area, 160 m²",
+   "ar": "الحي السابع، منطقة الحديقة الدولية، 160 م²",
    "m2": 160,
-   "p": 3100000
+   "p": 5800000
   },
   {
-   "en": "7th Zone, Ibrahim Abu El Naga St., 110 m²",
-   "ar": "الحي السابع، شارع إبراهيم أبو النجا، 110 م²",
-   "m2": 110,
-   "p": 3600000
+   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 100 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 100 م²",
+   "m2": 100,
+   "p": 2500000
+  },
+  {
+   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 70 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 70 م²",
+   "m2": 70,
+   "p": 3000000
   }
  ],
  "news": [
+  {
+   "en": "Parliament's housing committee heard developers' proposals; its deputy chair set out 7 axes for one market law, incl. buyer protection, rules for off-plan sales and early action on stalled projects.",
+   "ar": "استمعت لجنة الإسكان بمجلس النواب لمقترحات المطورين، وطرح وكيلها 7 محاور لقانون شامل للسوق، منها حماية المشترين وتنظيم البيع على الخريطة والتدخل المبكر في المشروعات المتعثرة.",
+   "src": "Youm7",
+   "url": "https://www.youm7.com/story/2026/12/28/%D9%88%D9%83%D9%8A%D9%84-%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D8%B7%D8%B1%D8%AD-7-%D9%85%D8%AD%D8%A7%D9%88%D8%B1-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A/7671877",
+   "d": "2026-12-28"
+  },
+  {
+   "en": "The same committee is due on 30 December to review how the building-violations reconciliation law has worked, including progress rates and problems in applying it.",
+   "ar": "تراجع اللجنة نفسها في 30 ديسمبر الأثر التشريعي لقانون التصالح في مخالفات البناء، بما في ذلك معدلات الإنجاز والتحديات التي ظهرت عند التطبيق.",
+   "src": "Youm7",
+   "url": "https://www.youm7.com/story/2026/12/28/%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D9%81%D8%AA%D8%AD-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%84%D8%AD-%D9%81%D9%89-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1/7670123",
+   "d": "2026-12-28"
+  },
   {
    "en": "The pound was steady against the dollar, with the central bank quoting EGP 53.82 buy and 53.96 sell.",
    "ar": "استقر الجنيه أمام الدولار، إذ سجل سعر الصرف لدى البنك المركزي 53.82 جنيه للشراء و53.96 جنيه للبيع.",
@@ -123,25 +137,11 @@
    "src": "Egyin",
    "url": "https://www.egyin.com/article/168792/500-%D8%A3%D9%84%D9%81-%D9%88%D8%AD%D8%AF%D8%A9-%D9%85%D8%AA%D8%A3%D8%AE%D8%B1%D8%A9-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%8A%D9%83%D8%B4%D9%81-%D8%AD%D8%AC%D9%85",
    "d": "2026-12-25"
-  },
-  {
-   "en": "A developer CEO said bank rates near 23% squeeze margins, unfinished flats are the market's main problem, and buyers who wanted 100–120 m² now look at about 70 m².",
-   "ar": "قال الرئيس التنفيذي لإحدى شركات التطوير إن فائدة البنوك القريبة من 23% تضغط على هوامش الربح، وإن الشقق غير المشطبة أكبر مشكلات السوق، وإن المشترين انتقلوا من طلب 100 إلى 120 م² إلى نحو 70 م².",
-   "src": "Masrawy",
-   "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/23/3098303/%D9%85%D8%B7%D9%88%D8%B1-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D9%82%D9%82-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B4%D8%B7%D8%A8%D8%A9-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D9%8A%D8%A9-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A3%D8%B2%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A",
-   "d": "2026-12-23"
-  },
-  {
-   "en": "The New Urban Communities Authority approved one-year green-building incentives for developers in new cities: fee cuts of 5–25%, up to 3 points off land-installment interest, and longer deadlines.",
-   "ar": "أقرت هيئة المجتمعات العمرانية الجديدة حوافز لمدة عام للمطورين في المدن الجديدة مقابل البناء الأخضر، تشمل خفض الرسوم بين 5% و25%، وخفض الفائدة حتى 3% ومد مهلة التنفيذ.",
-   "src": "Al Dawla 24",
-   "url": "https://aldawla24.com/2026/12/21/%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%AA%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D9%85%D8%B7%D9%88%D8%B1%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D9%8A%D9%86-%D8%AD%D9%88%D8%A7%D9%81/",
-   "d": "2026-12-21"
   }
  ],
  "outlook": {
-  "en": "Nasr City asking prices are steady, and steel and cement prices were mostly unchanged today. Demand comes mainly from end users, while investors wait for a new draft real-estate law. Main risks for a small developer: a 21% central-bank lending rate, urban inflation of 14.3% in November with a higher December reading expected, and rising land, fuel and finance costs.",
-  "ar": "تستقر أسعار الطلب في مدينة نصر، ولم تتغير أسعار الحديد والأسمنت في معظمها اليوم. ويأتي الطلب أساسًا من المشترين بغرض السكن، بينما ينتظر المستثمرون مشروع قانون عقاري جديد. وأبرز المخاطر على المطور الصغير: سعر إقراض لدى البنك المركزي عند 21%، وتضخم حضري بلغ 14.3% في نوفمبر مع توقع ارتفاعه في ديسمبر، وزيادة تكاليف الأرض والوقود والتمويل."
+  "en": "Nasr City asking prices are steady, and steel and cement prices were largely unchanged today. Parliament has started work on one law to regulate the property market, which may bring new rules on off-plan sales and buyer funds. Main risks for a small developer: a 21% central-bank lending rate, inflation of 14.3% in November with more pressure expected in December, and rising land, fuel and finance costs.",
+  "ar": "تستقر أسعار الطلب في مدينة نصر، ولم تتغير أسعار الحديد والأسمنت في معظمها اليوم. وبدأ مجلس النواب العمل على قانون موحد لتنظيم السوق العقاري قد يضع قواعد جديدة للبيع على الخريطة وأموال المشترين. وأبرز المخاطر على المطور الصغير: سعر إقراض لدى البنك المركزي عند 21%، وتضخم بلغ 14.3% في نوفمبر مع توقع ضغوط في ديسمبر، وارتفاع تكاليف الأرض والوقود والتمويل."
  },
  "h": [
   {
@@ -391,6 +391,11 @@
   },
   {
    "d": "2026-12-28",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-29",
    "lo": 26000,
    "hi": 35500
   }
