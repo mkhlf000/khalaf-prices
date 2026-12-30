@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -47,10 +47,10 @@
  },
  "comps": [
   {
-   "en": "7th Zone, International Garden area, 365 m²",
-   "ar": "الحي السابع، منطقة الحديقة الدولية، 365 م²",
-   "m2": 365,
-   "p": 15000000
+   "en": "7th Zone, near International Garden by Genena Mall and Abbas El Akkad, 270 m²",
+   "ar": "الحي السابع، بالقرب من الحديقة الدولية وجنينة مول وعباس العقاد، 270 م²",
+   "m2": 270,
+   "p": 9000000
   },
   {
    "en": "7th Zone, main street, 320 m²",
@@ -59,34 +59,34 @@
    "p": 8000000
   },
   {
-   "en": "7th Zone, off El Tayaran St., 220 m²",
-   "ar": "الحي السابع، متفرع من شارع الطيران، 220 م²",
+   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 220 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 220 م²",
+   "m2": 220,
+   "p": 8000000
+  },
+  {
+   "en": "7th Zone, off El Tayaran St. by the monorail, 220 m²",
+   "ar": "الحي السابع، متفرع من شارع الطيران بجوار المونوريل، 220 م²",
    "m2": 220,
    "p": 7000000
   },
   {
-   "en": "7th Zone, International Garden area, 220 m²",
-   "ar": "الحي السابع، منطقة الحديقة الدولية، 220 م²",
-   "m2": 220,
+   "en": "7th Zone, behind International Garden, 186 m²",
+   "ar": "الحي السابع، خلف الحديقة الدولية، 186 م²",
+   "m2": 186,
    "p": 6500000
   },
   {
-   "en": "7th Zone, International Garden area, 180 m²",
-   "ar": "الحي السابع، منطقة الحديقة الدولية، 180 م²",
+   "en": "7th Zone, near International Garden, 180 m²",
+   "ar": "الحي السابع، بالقرب من الحديقة الدولية، 180 م²",
    "m2": 180,
-   "p": 6000000
+   "p": 6250000
   },
   {
-   "en": "7th Zone, International Garden area, 160 m²",
-   "ar": "الحي السابع، منطقة الحديقة الدولية، 160 م²",
-   "m2": 160,
-   "p": 5800000
-  },
-  {
-   "en": "7th Zone, Zaker Hussein St. (Al Methaq), 100 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، 100 م²",
-   "m2": 100,
-   "p": 2500000
+   "en": "7th Zone, Ibrahim Abu El Naga St., 110 m²",
+   "ar": "الحي السابع، شارع إبراهيم أبو النجا، 110 م²",
+   "m2": 110,
+   "p": 3600000
   },
   {
    "en": "7th Zone, Zaker Hussein St. (Al Methaq), 70 m²",
@@ -96,6 +96,20 @@
   }
  ],
  "news": [
+  {
+   "en": "A contractors' federation board member expects Egyptian property prices to rise 15–20% in 2027 on higher material, building and finance costs, and urged banks to resume funding projects under construction.",
+   "ar": "توقع عضو بمجلس إدارة اتحاد مقاولي التشييد والبناء ارتفاع أسعار العقارات في مصر بين 15% و20% خلال 2027 بسبب زيادة تكاليف المواد والبناء والتمويل، ودعا البنوك إلى استئناف تمويل المشروعات قيد الإنشاء.",
+   "src": "Al Wafd",
+   "url": "https://www.alwafd.news/6036441",
+   "d": "2026-12-29"
+  },
+  {
+   "en": "A real-estate finance association member put Egypt's yearly housing shortfall at 250,000–300,000 units and said prices are unlikely to fall while it lasts.",
+   "ar": "قدّر عضو في الجمعية المصرية للتمويل العقاري العجز السنوي في الوحدات السكنية بين 250 و300 ألف وحدة، وقال إن تراجع الأسعار مستبعد ما دام هذا العجز قائمًا.",
+   "src": "Masrawy",
+   "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/29/3101202/%D8%B9%D8%B6%D9%88-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%B9%D8%AC%D8%B2-%D8%B3%D9%86%D9%88%D9%8A-%D9%8A%D8%B5%D9%84-%D9%84%D9%80-300-%D8%A3%D9%84%D9%81-%D9%88%D8%AD%D8%AF%D8%A9-%D8%B3%D9%83%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1",
+   "d": "2026-12-29"
+  },
   {
    "en": "Parliament's housing committee heard developers' proposals; its deputy chair set out 7 axes for one market law, incl. buyer protection, rules for off-plan sales and early action on stalled projects.",
    "ar": "استمعت لجنة الإسكان بمجلس النواب لمقترحات المطورين، وطرح وكيلها 7 محاور لقانون شامل للسوق، منها حماية المشترين وتنظيم البيع على الخريطة والتدخل المبكر في المشروعات المتعثرة.",
@@ -111,13 +125,6 @@
    "d": "2026-12-28"
   },
   {
-   "en": "The pound was steady against the dollar, with the central bank quoting EGP 53.82 buy and 53.96 sell.",
-   "ar": "استقر الجنيه أمام الدولار، إذ سجل سعر الصرف لدى البنك المركزي 53.82 جنيه للشراء و53.96 جنيه للبيع.",
-   "src": "Ahl Masr News",
-   "url": "https://ahlmasrnews.com/news/economy/13513346/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026",
-   "d": "2026-12-28"
-  },
-  {
    "en": "A developer sales head said buyers are now mostly end users who weigh location, quality, delivery and payment terms, while investors hold back until a new draft law is clear.",
    "ar": "قال رئيس القطاع التجاري بإحدى شركات التطوير إن المشترين حاليًا من الساعين للسكن أساسًا ويركزون على الموقع والجودة والتسليم وخطة السداد، بينما يتريث المستثمرون حتى يتضح مشروع القانون الجديد.",
    "src": "Al Nahar",
@@ -130,18 +137,11 @@
    "src": "Al Eqaria",
    "url": "https://www.aleqaria.com.eg/post/details/363479/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-11351",
    "d": "2026-12-26"
-  },
-  {
-   "en": "A former developers' chamber official estimated about 500,000 housing units are delayed in Egypt, with default rates of 50–60% at some developers, citing over-expansion and rising building costs.",
-   "ar": "قدّر المدير التنفيذي السابق لغرفة صناعة التطوير العقاري الوحدات السكنية المتأخرة في مصر بنحو 500 ألف وحدة، مع نسب تعثر تتراوح بين 50% و60% لدى بعض المطورين، بسبب التوسع المفرط وارتفاع تكاليف البناء.",
-   "src": "Egyin",
-   "url": "https://www.egyin.com/article/168792/500-%D8%A3%D9%84%D9%81-%D9%88%D8%AD%D8%AF%D8%A9-%D9%85%D8%AA%D8%A3%D8%AE%D8%B1%D8%A9-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%8A%D9%83%D8%B4%D9%81-%D8%AD%D8%AC%D9%85",
-   "d": "2026-12-25"
   }
  ],
  "outlook": {
-  "en": "Nasr City asking prices are steady, and steel and cement prices were largely unchanged today. Parliament has started work on one law to regulate the property market, which may bring new rules on off-plan sales and buyer funds. Main risks for a small developer: a 21% central-bank lending rate, inflation of 14.3% in November with more pressure expected in December, and rising land, fuel and finance costs.",
-  "ar": "تستقر أسعار الطلب في مدينة نصر، ولم تتغير أسعار الحديد والأسمنت في معظمها اليوم. وبدأ مجلس النواب العمل على قانون موحد لتنظيم السوق العقاري قد يضع قواعد جديدة للبيع على الخريطة وأموال المشترين. وأبرز المخاطر على المطور الصغير: سعر إقراض لدى البنك المركزي عند 21%، وتضخم بلغ 14.3% في نوفمبر مع توقع ضغوط في ديسمبر، وارتفاع تكاليف الأرض والوقود والتمويل."
+  "en": "Nasr City 7th Zone asking prices look steady on current listings, and steel and cement prices were unchanged today. Industry voices expect prices to keep rising in 2027 on costs and a housing shortfall. Main risks for a small developer are rising building and finance costs, slower investor demand, and rules for off-plan sales now under discussion in Parliament.",
+  "ar": "تبدو أسعار الطرح في الحي السابع بمدينة نصر مستقرة وفق الإعلانات الحالية، ولم تتغير أسعار الحديد والأسمنت اليوم. ويتوقع عاملون في القطاع استمرار ارتفاع الأسعار في 2027 بسبب التكاليف وعجز المعروض السكني. وأبرز المخاطر على المطور الصغير ارتفاع تكاليف البناء والتمويل، وتباطؤ طلب المستثمرين، وقواعد البيع على الخريطة المطروحة للنقاش في البرلمان."
  },
  "h": [
   {
@@ -396,6 +396,11 @@
   },
   {
    "d": "2026-12-29",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2026-12-30",
    "lo": 26000,
    "hi": 35500
   }
