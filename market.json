@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -53,49 +53,56 @@
    "p": 10000000
   },
   {
-   "en": "7th Zone, near International Garden, 220 m²",
-   "ar": "الحي السابع، بالقرب من الحديقة الدولية، 220 م²",
+   "en": "7th Zone, main street, fully finished, 320 m²",
+   "ar": "الحي السابع، شارع رئيسي، تشطيب كامل، 320 م²",
+   "m2": 320,
+   "p": 8000000
+  },
+  {
+   "en": "7th Zone, near International Garden and Abbas El Akkad, garden view, 270 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية وعباس العقاد، إطلالة على الحديقة، 270 م²",
+   "m2": 270,
+   "p": 9000000
+  },
+  {
+   "en": "7th Zone, near International Garden, modern building, 220 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، عقار حديث، 220 م²",
    "m2": 220,
-   "p": 6500000
+   "p": 7250000
   },
   {
-   "en": "7th Zone, super-lux finish, owner listing, 205 m²",
-   "ar": "الحي السابع، تشطيب سوبر لوكس، من المالك، 205 م²",
-   "m2": 205,
-   "p": 6000000
+   "en": "7th Zone, near Tayaran St. and the monorail, 4 bedrooms, 220 m²",
+   "ar": "الحي السابع، قرب شارع الطيران والمونوريل، 4 غرف، 220 م²",
+   "m2": 220,
+   "p": 7000000
   },
   {
-   "en": "7th Zone, by International Garden, finished, 200 m²",
-   "ar": "الحي السابع، بجوار الحديقة الدولية، مشطبة، 200 م²",
-   "m2": 200,
-   "p": 5200000
-  },
-  {
-   "en": "7th Zone, near International Garden, 180 m²",
-   "ar": "الحي السابع، بالقرب من الحديقة الدولية، 180 م²",
+   "en": "7th Zone, near International Garden, super-lux finish, 180 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، تشطيب سوبر لوكس، 180 م²",
    "m2": 180,
-   "p": 6000000
+   "p": 6250000
   },
   {
-   "en": "7th Zone, next to International Garden, owner listing, 160 m²",
-   "ar": "الحي السابع، بجوار الحديقة الدولية، من المالك، 160 م²",
-   "m2": 160,
-   "p": 5800000
+   "en": "7th Zone, near International Garden, registered, 137 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، مسجلة، 137 م²",
+   "m2": 137,
+   "p": 4000000
   },
   {
-   "en": "7th Zone, Zaker Hussein St. (Al Methaq), owner listing, 100 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، من المالك، 100 م²",
-   "m2": 100,
-   "p": 2500000
-  },
-  {
-   "en": "7th Zone, Zaker Hussein St. (Al Methaq), ground floor, 70 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، دور أرضي، 70 م²",
+   "en": "7th Zone, Zaker Hussein St. (Al Methaq), raised ground floor, 70 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، دور أرضي مرتفع، 70 م²",
    "m2": 70,
    "p": 3000000
   }
  ],
  "news": [
+  {
+   "en": "The pound ended 2026 near EGP 53.3 per dollar, firmer in December but about 10.5% weaker over the year; the central bank kept its overnight deposit rate at 20% on 17 December.",
+   "ar": "أنهى الجنيه عام 2026 قرب 53.3 جنيهًا للدولار، متحسنًا في ديسمبر لكنه فقد نحو 10.5% من قيمته خلال العام، وأبقى البنك المركزي سعر عائد الإيداع لليلة واحدة عند 20% في 17 ديسمبر.",
+   "src": "Investing.com",
+   "url": "https://sa.investing.com/news/forex-news/article-3480129",
+   "d": "2026-12-31"
+  },
   {
    "en": "The Housing Ministry cut instalment interest on luxury and middle-income units in new cities to 10% a year, for units contracted in 2027; it was linked to the central bank rate.",
    "ar": "خفّضت وزارة الإسكان الفائدة على أقساط وحدات الإسكان الفاخر والمتوسط بالمدن الجديدة إلى 10% سنويًا للتعاقدات خلال 2027، بعد أن كانت مرتبطة بسعر البنك المركزي.",
@@ -118,30 +125,23 @@
    "d": "2026-12-29"
   },
   {
+   "en": "A Real Estate Development Chamber member expects prices to rise 10–15% in 2027 and nominal sales to grow 5–10%, gradually and unevenly by area, if the economy stays stable.",
+   "ar": "توقع عضو بغرفة التطوير العقاري ارتفاع الأسعار بين 10% و15% في 2027 ونمو المبيعات الاسمية بين 5% و10%، بشكل تدريجي يتفاوت حسب المنطقة، في حال استقرار الاقتصاد.",
+   "src": "Al Mal News",
+   "url": "https://almalnews.com/2156963/%D8%B9%D8%B6%D9%88-%D8%BA%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%B1%D8%B4%D8%AD%D8%A9-%D9%84%D9%84%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9/",
+   "d": "2026-12-28"
+  },
+  {
    "en": "Developers expect unit prices to rise 5–15% in 2027; rebar averaged about EGP 43,050/t in November, up 12.7% since January, and cement rose 9.5%.",
    "ar": "يتوقع مطورون ارتفاع أسعار الوحدات بين 5% و15% في 2027، إذ بلغ متوسط سعر الحديد نحو 43,050 جنيهًا للطن في نوفمبر بزيادة 12.7% منذ يناير، وارتفع الأسمنت 9.5%.",
    "src": "Economy Trend",
    "url": "https://economy-trend.com/real-estate/29775/",
    "d": "2026-12-28"
-  },
-  {
-   "en": "Parliament's housing committee heard developers' proposals; its deputy chair set out 7 axes for one market law, incl. buyer protection, rules for off-plan sales and early action on stalled projects.",
-   "ar": "استمعت لجنة الإسكان بمجلس النواب لمقترحات المطورين، وطرح وكيلها 7 محاور لقانون شامل للسوق، منها حماية المشترين وتنظيم البيع على الخريطة والتدخل المبكر في المشروعات المتعثرة.",
-   "src": "Youm7",
-   "url": "https://www.youm7.com/story/2026/12/28/%D9%88%D9%83%D9%8A%D9%84-%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D8%B7%D8%B1%D8%AD-7-%D9%85%D8%AD%D8%A7%D9%88%D8%B1-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A/7671877",
-   "d": "2026-12-28"
-  },
-  {
-   "en": "Developers said mortgage finance covers no more than 2% of property sales and warned that very long instalment plans strain smaller developers.",
-   "ar": "قال مطورون إن التمويل العقاري لا يغطي أكثر من 2% من مبيعات العقارات، وحذروا من أن خطط التقسيط الطويلة جدًا تضغط على المطورين الأصغر.",
-   "src": "Daily News Egypt",
-   "url": "https://dailynewsegypt.com/2026/12/27/egypts-extended-property-instalment-plans-expose-developers-to-growing-financial-risks/",
-   "d": "2026-12-27"
   }
  ],
  "outlook": {
-  "en": "Asking prices in Nasr City's 7th Zone look steady on current listings, and steel and cement prices held today. Developers expect prices to rise 5–15% in 2027 on costs, and the state cut instalment interest on its new-city units to 10%. Main risks for a small developer: rising build and finance costs, weaker buyer purchasing power, and tougher competition from cheaper state instalments.",
-  "ar": "تبدو أسعار الطرح في الحي السابع بمدينة نصر مستقرة وفق الإعلانات الحالية، وثبتت أسعار الحديد والأسمنت اليوم. ويتوقع مطورون ارتفاع الأسعار بين 5% و15% في 2027 بسبب التكاليف، فيما خفّضت الدولة فائدة أقساط وحداتها بالمدن الجديدة إلى 10%. وأبرز المخاطر على المطور الصغير ارتفاع تكاليف البناء والتمويل، وتراجع القدرة الشرائية، ومنافسة أقساط الدولة الأرخص."
+  "en": "Listed asking prices in Nasr City's 7th Zone look steady, and rebar and cement prices held at the start of 2027. Industry voices expect unit prices to rise about 10–20% in 2027, driven by costs, while the pound firmed in December and policy rates stay near 20%. Main risks for a small developer: costly bank finance, rising material and building costs, and buyers' limited purchasing power.",
+  "ar": "تبدو أسعار الطرح المعلنة في الحي السابع بمدينة نصر مستقرة، وثبتت أسعار الحديد والأسمنت مع بداية 2027. ويتوقع عاملون بالقطاع ارتفاع أسعار الوحدات بنحو 10% إلى 20% خلال 2027 بفعل التكاليف، في حين تحسّن الجنيه في ديسمبر وبقيت أسعار الفائدة قرب 20%. وأبرز المخاطر على المطور الصغير ارتفاع كلفة التمويل المصرفي، وزيادة تكاليف المواد والبناء، ومحدودية القدرة الشرائية للمشترين."
  },
  "h": [
   {
@@ -406,6 +406,11 @@
   },
   {
    "d": "2026-12-31",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2027-01-01",
    "lo": 26000,
    "hi": 35500
   }
