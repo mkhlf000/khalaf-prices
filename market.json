@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "area": {
   "en": "Nasr City, Cairo · apartments",
   "ar": "مدينة نصر، القاهرة · شقق"
@@ -47,8 +47,8 @@
  },
  "comps": [
   {
-   "en": "7th Zone, behind International Garden, 365 m²",
-   "ar": "الحي السابع، خلف الحديقة الدولية، 365 م²",
+   "en": "7th Zone, near International Garden, 365 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، 365 م²",
    "m2": 365,
    "p": 10000000
   },
@@ -59,43 +59,64 @@
    "p": 8000000
   },
   {
-   "en": "7th Zone, near International Garden and Abbas El Akkad, garden view, 270 m²",
-   "ar": "الحي السابع، قرب الحديقة الدولية وعباس العقاد، إطلالة على الحديقة، 270 م²",
+   "en": "7th Zone, International Garden, 270 m²",
+   "ar": "الحي السابع، الحديقة الدولية، 270 م²",
    "m2": 270,
    "p": 9000000
   },
   {
-   "en": "7th Zone, near International Garden, modern building, 220 m²",
-   "ar": "الحي السابع، قرب الحديقة الدولية، عقار حديث، 220 م²",
+   "en": "7th Zone, Zaker Hussein main road (Al Methaq), 220 m²",
+   "ar": "الحي السابع، شارع ذاكر حسين الرئيسي (الميثاق)، 220 م²",
    "m2": 220,
-   "p": 7250000
+   "p": 8000000
   },
   {
-   "en": "7th Zone, near Tayaran St. and the monorail, 4 bedrooms, 220 m²",
-   "ar": "الحي السابع، قرب شارع الطيران والمونوريل، 4 غرف، 220 م²",
-   "m2": 220,
-   "p": 7000000
+   "en": "7th Zone, super-lux finish, share of land and garage, 205 m²",
+   "ar": "الحي السابع، تشطيب سوبر لوكس، حصة في الأرض والجراج، 205 م²",
+   "m2": 205,
+   "p": 6500000
   },
   {
-   "en": "7th Zone, near International Garden, super-lux finish, 180 m²",
-   "ar": "الحي السابع، قرب الحديقة الدولية، تشطيب سوبر لوكس، 180 م²",
-   "m2": 180,
-   "p": 6250000
+   "en": "7th Zone, behind International Garden, 186 m²",
+   "ar": "الحي السابع، خلف الحديقة الدولية، 186 م²",
+   "m2": 186,
+   "p": 6500000
   },
   {
-   "en": "7th Zone, near International Garden, registered, 137 m²",
-   "ar": "الحي السابع، قرب الحديقة الدولية، مسجلة، 137 م²",
-   "m2": 137,
-   "p": 4000000
+   "en": "7th Zone, near International Garden, 150 m²",
+   "ar": "الحي السابع، قرب الحديقة الدولية، 150 م²",
+   "m2": 150,
+   "p": 3700000
   },
   {
-   "en": "7th Zone, Zaker Hussein St. (Al Methaq), raised ground floor, 70 m²",
-   "ar": "الحي السابع، شارع ذاكر حسين (الميثاق)، دور أرضي مرتفع، 70 م²",
-   "m2": 70,
-   "p": 3000000
+   "en": "7th Zone, 100 m²",
+   "ar": "الحي السابع، 100 م²",
+   "m2": 100,
+   "p": 2750000
   }
  ],
  "news": [
+  {
+   "en": "Factory rebar prices held on 2 January: Ezz at EGP 40,850/t and Beshay at 40,200/t; Suez cement stood at EGP 3,880/t and Helwan at 4,030/t.",
+   "ar": "استقرت أسعار حديد التسليح تسليم المصنع في 2 يناير، إذ سجل حديد عز 40,850 جنيهًا للطن وبشاي 40,200 جنيه، وبلغ أسمنت السويس 3,880 جنيهًا وحلوان 4,030 جنيهًا للطن.",
+   "src": "Mobtada",
+   "url": "https://www.mobtada.com/economy/1684149/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B7%D9%86-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-2027",
+   "d": "2027-01-02"
+  },
+  {
+   "en": "Parliament's housing committee opened a review of rules for the property market and developers, and will assess the building-violations reconciliation law.",
+   "ar": "فتحت لجنة الإسكان بمجلس النواب ملف تنظيم السوق العقارية وشركات التطوير، وتعتزم تقييم قانون التصالح في مخالفات البناء.",
+   "src": "CNews Arab",
+   "url": "https://www.cnewsarab.com/%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-1-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027-%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%B9%D9%84%D9%89/",
+   "d": "2027-01-01"
+  },
+  {
+   "en": "A developers' association member put residential sales in the first nine months of 2026 at about EGP 1.5 trillion across some 105,000 units, 79% of it by the ten largest developers.",
+   "ar": "قدّر عضو بجمعية المطورين العقاريين المبيعات السكنية في أول تسعة أشهر من 2026 بنحو 1.5 تريليون جنيه لقرابة 105 آلاف وحدة، استحوذ أكبر عشرة مطورين على 79% منها.",
+   "src": "Property Plus",
+   "url": "https://propertypluseg.com/%D8%AC%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%B1%D8%B4%D8%AD%D8%A9-%D9%84%D9%84%D8%A7%D8%B1%D8%AA/",
+   "d": "2026-12-31"
+  },
   {
    "en": "The pound ended 2026 near EGP 53.3 per dollar, firmer in December but about 10.5% weaker over the year; the central bank kept its overnight deposit rate at 20% on 17 December.",
    "ar": "أنهى الجنيه عام 2026 قرب 53.3 جنيهًا للدولار، متحسنًا في ديسمبر لكنه فقد نحو 10.5% من قيمته خلال العام، وأبقى البنك المركزي سعر عائد الإيداع لليلة واحدة عند 20% في 17 ديسمبر.",
@@ -111,37 +132,16 @@
    "d": "2026-12-30"
   },
   {
-   "en": "A contractors' federation board member expects Egyptian property prices to rise 15–20% in 2027 on higher material, building and finance costs, and urged banks to resume funding projects under construction.",
-   "ar": "توقع عضو بمجلس إدارة اتحاد مقاولي التشييد والبناء ارتفاع أسعار العقارات في مصر بين 15% و20% خلال 2027 بسبب زيادة تكاليف المواد والبناء والتمويل، ودعا البنوك إلى استئناف تمويل المشروعات قيد الإنشاء.",
-   "src": "Al Wafd",
-   "url": "https://www.alwafd.news/6036441",
-   "d": "2026-12-29"
-  },
-  {
-   "en": "A real-estate finance association member put Egypt's yearly housing shortfall at 250,000–300,000 units and said prices are unlikely to fall while it lasts.",
-   "ar": "قدّر عضو في الجمعية المصرية للتمويل العقاري العجز السنوي في الوحدات السكنية بين 250 و300 ألف وحدة، وقال إن تراجع الأسعار مستبعد ما دام هذا العجز قائمًا.",
-   "src": "Masrawy",
-   "url": "https://www.masrawy.com/news/realestate-news/details/2026/12/29/3101202/%D8%B9%D8%B6%D9%88-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%B9%D8%AC%D8%B2-%D8%B3%D9%86%D9%88%D9%8A-%D9%8A%D8%B5%D9%84-%D9%84%D9%80-300-%D8%A3%D9%84%D9%81-%D9%88%D8%AD%D8%AF%D8%A9-%D8%B3%D9%83%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1",
-   "d": "2026-12-29"
-  },
-  {
-   "en": "A Real Estate Development Chamber member expects prices to rise 10–15% in 2027 and nominal sales to grow 5–10%, gradually and unevenly by area, if the economy stays stable.",
-   "ar": "توقع عضو بغرفة التطوير العقاري ارتفاع الأسعار بين 10% و15% في 2027 ونمو المبيعات الاسمية بين 5% و10%، بشكل تدريجي يتفاوت حسب المنطقة، في حال استقرار الاقتصاد.",
-   "src": "Al Mal News",
-   "url": "https://almalnews.com/2156963/%D8%B9%D8%B6%D9%88-%D8%BA%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%B1%D8%B4%D8%AD%D8%A9-%D9%84%D9%84%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9/",
-   "d": "2026-12-28"
-  },
-  {
-   "en": "Developers expect unit prices to rise 5–15% in 2027; rebar averaged about EGP 43,050/t in November, up 12.7% since January, and cement rose 9.5%.",
-   "ar": "يتوقع مطورون ارتفاع أسعار الوحدات بين 5% و15% في 2027، إذ بلغ متوسط سعر الحديد نحو 43,050 جنيهًا للطن في نوفمبر بزيادة 12.7% منذ يناير، وارتفع الأسمنت 9.5%.",
-   "src": "Economy Trend",
-   "url": "https://economy-trend.com/real-estate/29775/",
-   "d": "2026-12-28"
+   "en": "The Housing Ministry plans a 100,000-unit launch in January, including 20,000 private-developer units of about 90 m² with 30% down and 8% finance.",
+   "ar": "تعتزم وزارة الإسكان طرح 100 ألف وحدة في يناير، منها 20 ألف وحدة لمطورين من القطاع الخاص بمساحة نحو 90 م² بمقدم 30% وتمويل بفائدة 8%.",
+   "src": "Matn News",
+   "url": "https://www.matnnews.com/321297",
+   "d": "2026-12-27"
   }
  ],
  "outlook": {
-  "en": "Listed asking prices in Nasr City's 7th Zone look steady, and rebar and cement prices held at the start of 2027. Industry voices expect unit prices to rise about 10–20% in 2027, driven by costs, while the pound firmed in December and policy rates stay near 20%. Main risks for a small developer: costly bank finance, rising material and building costs, and buyers' limited purchasing power.",
-  "ar": "تبدو أسعار الطرح المعلنة في الحي السابع بمدينة نصر مستقرة، وثبتت أسعار الحديد والأسمنت مع بداية 2027. ويتوقع عاملون بالقطاع ارتفاع أسعار الوحدات بنحو 10% إلى 20% خلال 2027 بفعل التكاليف، في حين تحسّن الجنيه في ديسمبر وبقيت أسعار الفائدة قرب 20%. وأبرز المخاطر على المطور الصغير ارتفاع كلفة التمويل المصرفي، وزيادة تكاليف المواد والبناء، ومحدودية القدرة الشرائية للمشترين."
+  "en": "Asking prices in Nasr City's 7th Zone look steady, and factory rebar and cement prices were unchanged on 2 January. Industry voices still expect unit prices to rise 5–20% in 2027 on costs, while sales are concentrated among large developers and the state is launching a large subsidised-housing offer. Main risks for a small developer: costly bank finance, rising fuel and material costs, and buyers' limited purchasing power.",
+  "ar": "تبدو أسعار الطرح في الحي السابع بمدينة نصر مستقرة، ولم تتغير أسعار الحديد والأسمنت تسليم المصنع في 2 يناير. ولا يزال عاملون بالقطاع يتوقعون ارتفاع أسعار الوحدات بين 5% و20% خلال 2027 بفعل التكاليف، في حين تتركز المبيعات لدى كبار المطورين وتطرح الدولة عددًا كبيرًا من الوحدات المدعومة. وأبرز المخاطر على المطور الصغير ارتفاع كلفة التمويل المصرفي، وزيادة أسعار الوقود ومواد البناء، ومحدودية القدرة الشرائية للمشترين."
  },
  "h": [
   {
@@ -411,6 +411,11 @@
   },
   {
    "d": "2027-01-01",
+   "lo": 26000,
+   "hi": 35500
+  },
+  {
+   "d": "2027-01-02",
    "lo": 26000,
    "hi": 35500
   }
